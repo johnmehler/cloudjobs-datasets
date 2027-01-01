@@ -1,22 +1,22 @@
 technology,job_count,jobs_with_salary,avg_salary_usd,in_filter_catalog
-Python,6911,3586,190236,true
-AWS,5097,2706,198024,true
-Kubernetes,4304,2281,202183,true
-Azure,3588,1795,194133,true
-Linux,3421,1638,173784,true
-GCP,2760,1491,206676,true
-Java,2399,1150,191455,true
-Terraform,2375,1329,195123,true
-SQL,2337,1205,184784,true
-Docker,2305,1159,186831,true
-Bash,1416,726,166384,true
-Git,1397,578,171864,true
-JavaScript,1387,682,178603,true
-Ansible,1322,743,177116,true
-Jenkins,797,350,176512,true
-PowerShell,778,410,149873,true
-GitHub Actions,578,277,186750,true
-Cisco,558,332,149066,true
-Red Hat,293,173,156429,true
-Azure DevOps,266,101,155019,true
-Oracle Cloud,203,62,174702,true
+Python,6565,3442,190060,true
+AWS,4749,2577,197843,true
+Kubernetes,4047,2184,202285,true
+Linux,3329,1580,174224,true
+Azure,3283,1653,193670,true
+GCP,2486,1346,208106,true
+Terraform,2225,1277,194793,true
+SQL,2200,1138,184304,true
+Java,2177,1072,190953,true
+Docker,2111,1065,187061,true
+Bash,1389,711,165399,true
+Git,1345,561,171298,true
+JavaScript,1271,631,178853,true
+Ansible,1270,715,174404,true
+PowerShell,755,397,149688,true
+Jenkins,729,325,174382,true
+Cisco,567,333,148300,true
+GitHub Actions,523,260,187961,true
+Red Hat,291,166,150216,true
+Azure DevOps,254,103,154465,true
+Oracle Cloud,201,56,172349,true

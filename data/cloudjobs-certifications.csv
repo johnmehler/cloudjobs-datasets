@@ -1,49 +1,49 @@
 cert_id,code,title,provider,in_catalog,job_count,jobs_with_salary,avg_salary_usd
-security,SECURITY,SECURITY,,false,513,388,141788
-cissp,CISSP,CISSP - Certified Information Systems Security Professional,CISSP,true,498,335,168913
-ccna,CCNA,CCNA - Cisco Certified Network Associate,Cisco,true,242,154,141072
-ccnp,CCNP,CCNP - Cisco Certified Network Professional,Cisco,true,225,137,148146
-a,A,A,,false,164,120,157072
-cka,CKA,CKA - Certified Kubernetes Administrator,Kubernetes,true,162,105,165754
-oscp,OSCP,OSCP - Offensive Security Certified Professional,Offensive Security,true,158,95,212830
-cks,CKS,CKS - Certified Kubernetes Security Specialist,Kubernetes,true,116,77,189123
-sapc02,SAP-C02,SAP-C02 - AWS Certified Solutions Architect - Professional,AWS,true,102,70,168637
-saac03,SAA-C03,SAA-C03 - AWS Certified Solutions Architect - Associate,AWS,true,102,67,158109
-scsc02,SCS-C02,SCS-C02 - AWS Certified Security - Specialty,AWS,true,96,61,172050
-ceh,CEH,CEH - Certified Ethical Hacker,CEH,true,82,48,169805
-network,NETWORK,NETWORK,,false,78,49,141500
-az305,AZ-305,AZ-305 - Microsoft Certified: Azure Solutions Architect Expert,Azure,true,77,57,165568
-ckad,CKAD,CKAD - Certified Kubernetes Application Developer,Kubernetes,true,74,43,170321
-cysa,CYSA,CYSA,,false,69,53,144546
-rhcsa,RHCSA,RHCSA - Red Hat Certified System Administrator,Red Hat,true,66,46,141631
-itil4fnd,ITIL-4-FND,ITIL-4-FND - ITIL 4 Foundation,ITIL,true,59,34,144370
-rhce,RHCE,RHCE - Red Hat Certified Engineer,Red Hat,true,57,37,148517
-casp,CASP,CASP,,false,55,50,153364
-az104,AZ-104,AZ-104 - Microsoft Certified: Azure Administrator Associate,Azure,true,52,35,136059
-az500,AZ-500,AZ-500 - Microsoft Certified: Azure Security Engineer Associate,Azure,true,49,23,180772
-linux,LINUX,LINUX,,false,41,32,133338
-ansc01,ANS-C01,ANS-C01 - AWS Certified Expert Networking - Specialty,AWS,true,38,15,176996
-clfc02,CLF-C01,CLF-C01 - AWS Certified Cloud Practitioner,AWS,true,37,28,138594
-gcppcse,GCP-PCSE,GCP-PCSE - Google Cloud Certified Professional Security Engineer,GCP,true,34,20,188532
-soac02,SOA-C02,SOA-C02 - AWS Certified SysOps Administrator - Associate,AWS,true,31,26,152367
-cloud,CLOUD,CLOUD,,false,26,21,142414
-az900,AZ-900,AZ-900 - Microsoft Certified: Azure Fundamentals,Azure,true,23,9,111782
-ta003,TA003,TA003,,false,23,16,166542
-server,SERVER,SERVER,,false,22,15,132774
-dopc02,DOP-C02,DOP-C02 - AWS Certified DevOps Engineer - Professional,AWS,true,21,15,160392
+security,SECURITY,SECURITY,,false,530,400,142278
+cissp,CISSP,CISSP - Certified Information Systems Security Professional,CISSP,true,484,324,170001
+ccna,CCNA,CCNA - Cisco Certified Network Associate,Cisco,true,246,161,143322
+ccnp,CCNP,CCNP - Cisco Certified Network Professional,Cisco,true,229,141,146705
+cka,CKA,CKA - Certified Kubernetes Administrator,Kubernetes,true,174,103,164658
+oscp,OSCP,OSCP - Offensive Security Certified Professional,Offensive Security,true,164,99,217363
+a,A,A,,false,162,121,156244
+cks,CKS,CKS - Certified Kubernetes Security Specialist,Kubernetes,true,123,80,191017
+sapc02,SAP-C02,SAP-C02 - AWS Certified Solutions Architect - Professional,AWS,true,104,74,173687
+saac03,SAA-C03,SAA-C03 - AWS Certified Solutions Architect - Associate,AWS,true,92,63,158880
+scsc02,SCS-C02,SCS-C02 - AWS Certified Security - Specialty,AWS,true,92,57,174068
+network,NETWORK,NETWORK,,false,87,57,137518
+ceh,CEH,CEH - Certified Ethical Hacker,CEH,true,81,47,171513
+ckad,CKAD,CKAD - Certified Kubernetes Application Developer,Kubernetes,true,78,36,165551
+az305,AZ-305,AZ-305 - Microsoft Certified: Azure Solutions Architect Expert,Azure,true,74,52,166086
+rhcsa,RHCSA,RHCSA - Red Hat Certified System Administrator,Red Hat,true,68,44,142129
+cysa,CYSA,CYSA,,false,68,53,143264
+rhce,RHCE,RHCE - Red Hat Certified Engineer,Red Hat,true,62,37,148683
+itil4fnd,ITIL-4-FND,ITIL-4-FND - ITIL 4 Foundation,ITIL,true,55,35,144518
+casp,CASP,CASP,,false,55,50,154316
+az104,AZ-104,AZ-104 - Microsoft Certified: Azure Administrator Associate,Azure,true,51,34,135528
+az500,AZ-500,AZ-500 - Microsoft Certified: Azure Security Engineer Associate,Azure,true,50,23,179359
+ansc01,ANS-C01,ANS-C01 - AWS Certified Expert Networking - Specialty,AWS,true,45,19,178331
+linux,LINUX,LINUX,,false,45,36,127748
+clfc02,CLF-C01,CLF-C01 - AWS Certified Cloud Practitioner,AWS,true,32,24,133162
+gcppcse,GCP-PCSE,GCP-PCSE - Google Cloud Certified Professional Security Engineer,GCP,true,30,19,209780
+soac02,SOA-C02,SOA-C02 - AWS Certified SysOps Administrator - Associate,AWS,true,28,25,153278
+cloud,CLOUD,CLOUD,,false,25,20,143055
+server,SERVER,SERVER,,false,25,19,116174
+dopc02,DOP-C02,DOP-C02 - AWS Certified DevOps Engineer - Professional,AWS,true,24,16,163143
+ta003,TA003,TA003,,false,21,16,166005
+az900,AZ-900,AZ-900 - Microsoft Certified: Azure Fundamentals,Azure,true,16,6,98123
+az400,AZ-400,AZ-400 - Microsoft Certified: DevOps Engineer Expert,Azure,true,13,6,154057
 az204,AZ-204,AZ-204 - Microsoft Certified: Azure Developer Associate,Azure,true,12,7,158693
-az400,AZ-400,AZ-400 - Microsoft Certified: DevOps Engineer Expert,Azure,true,10,6,154057
-gcppca,GCP-PCA,GCP-PCA - Google Cloud Certified Professional Cloud Architect,GCP,true,9,5,215874
-focp,FOCP,FOCP - FinOps Certified Practitioner,FinOps,true,9,5,171500
+gcppca,GCP-PCA,GCP-PCA - Google Cloud Certified Professional Cloud Architect,GCP,true,11,5,217874
+focp,FOCP,FOCP - FinOps Certified Practitioner,FinOps,true,10,6,199904
 dvac02,DVA-C02,DVA-C02 - AWS Certified Developer - Associate,AWS,true,8,3,141218
-dca,DCA,DCA - Docker Certified Associate,Docker,true,8,3,193154
 dbsc01,DBS-C01,DBS-C01 - AWS Certified Database - Specialty,AWS,true,8,4,189335
-dp203,DP-203,DP-203 - Microsoft Certified: Azure Data Engineer Associate,Azure,true,6,3,161117
+dca,DCA,DCA - Docker Certified Associate,Docker,true,7,2,199731
+dp203,DP-203,DP-203 - Microsoft Certified: Azure Data Engineer Associate,Azure,true,5,3,161117
+gcppcdop,GCPPCDOP,GCPPCDOP,,false,2,1,261500
+gcppcne,GCP-PCNE,GCP-PCNE - Google Cloud Certified Professional Network Engineer,GCP,true,2,2,177459
 rhca,RHCA,RHCA - Red Hat Certified Architect,Red Hat,true,2,0,
 mlsc01,MLS-C01,MLS-C01 - AWS Certified Machine Learning - Specialty,AWS,true,2,0,
-gcppcne,GCP-PCNE,GCP-PCNE - Google Cloud Certified Professional Network Engineer,GCP,true,2,2,177459
 gcpace,GCP-ACE,GCP-ACE - Google Cloud Certified Associate Cloud Engineer,GCP,true,1,1,139500
 gcppcdb,GCP-PCDB,GCP-PCDB - Google Cloud Certified Professional Database Engineer,GCP,true,1,1,202500
 gcppcml,GCP-PCML,GCP-PCML - Google Cloud Certified Professional Machine Learning Engineer,GCP,true,1,1,227650
-gcppcdop,GCPPCDOP,GCPPCDOP,,false,1,1,261500
 ai102,AI-102,AI-102 - Microsoft Certified: Azure AI Engineer Associate,Azure,true,1,0,

@@ -1,1511 +1,1470 @@
 location,job_count,jobs_with_salary,avg_salary_usd
-"San Francisco, CA",809,770,245740
-"New York, NY",731,673,223352
-"Bengaluru, India",598,27,185860
-Remote - United States,541,458,199066
-"Washington, DC",443,422,185449
-United States,332,256,186513
-"Seattle, WA",331,291,241133
-"London, United Kingdom",322,55,217486
-"Sunnyvale, CA",276,216,194169
-"Santa Clara, CA",246,124,220342
-"Austin, TX",228,138,202192
-"Toronto, Ontario, Canada",200,84,210443
-"Bellevue, WA",191,188,233162
-Singapore,190,10,201833
-"Hawthorne, CA",180,178,159795
-"Boston, MA",172,164,175589
-"Palo Alto, CA",170,158,194026
-"Costa Mesa, CA",158,151,176939
-"Denver, CO",147,143,175668
-"Chicago, IL",133,115,179857
-"San Jose, CA",132,95,249999
-"Pune, India",120,5,186814
-"Mountain View, CA",118,113,219257
-"Dublin, Ireland",114,16,228544
-Hybrid,114,45,220589
-"Redmond, WA",113,105,166131
-"Hyderabad, India",109,2,199975
-"San Mateo, CA",109,109,223525
-"Reston, VA",104,94,167123
-"McLean, VA",100,100,159583
-"Chantilly, VA",95,94,162121
-"Tel Aviv, Israel",94,2,215500
-Remote,92,41,203060
-Remote - Canada,86,58,201149
-"Long Beach, CA",82,82,161240
-Texas,81,72,188863
-Canada,81,57,206079
-"Atlanta, GA",81,72,170691
-Remote - Worldwide,81,4,144675
-California,80,66,187198
-"Seoul, South Korea",78,6,172922
-"Paris, France",77,2,191750
-"Dallas, TX",77,62,169371
-United Kingdom,75,25,210483
-"Sydney, Australia",74,10,203920
-"Starbase, TX",71,22,156364
-"Bastrop, TX",71,30,166958
-"Amsterdam, Netherlands",69,12,220462
-"Arlington, VA",65,65,155658
-"Tokyo, Japan",65,3,181710
-"Warsaw, Poland",63,4,165475
-"Los Angeles, CA",62,53,178645
-"Memphis, TN",60,8,156500
-"San Diego, CA",60,59,165655
-"Taipei, Taiwan",60,1,184250
-"Nashville, TN",58,12,146863
-Florida,57,56,162751
-India,55,8,164731
-"Munich, Germany",55,7,195492
-Virginia,54,49,177500
+"San Francisco, CA",766,726,245944
+"New York, NY",712,656,224340
+"Bengaluru, India",545,25,184454
+Remote - United States,499,447,200179
+"Washington, DC",437,412,183444
+United States,318,235,192123
+"Seattle, WA",314,277,243517
+"London, United Kingdom",297,53,217064
+"Sunnyvale, CA",252,216,197750
+"Austin, TX",231,131,201206
+"Santa Clara, CA",205,87,216371
+"Bellevue, WA",191,190,228785
+Singapore,190,13,186425
+"Toronto, Ontario, Canada",180,82,218984
+"Hawthorne, CA",175,173,160783
+"Boston, MA",160,150,179781
+"Palo Alto, CA",159,144,194346
+"Denver, CO",153,148,175095
+"Costa Mesa, CA",153,146,179259
+"San Jose, CA",140,96,251107
+Hybrid,118,50,231660
+"Chicago, IL",114,97,172701
+"Redmond, WA",113,105,166219
+"Pune, India",109,3,156628
+"Dublin, Ireland",106,16,234978
+"San Mateo, CA",106,106,220016
+"Reston, VA",105,94,167365
+Remote,104,52,193328
+"McLean, VA",101,101,161542
+"Chantilly, VA",95,94,159702
+"Mountain View, CA",93,93,220382
+Canada,91,70,213980
+"Hyderabad, India",91,1,147100
+United Kingdom,90,26,211995
+"Tel Aviv, Israel",87,5,193466
+Remote - Canada,86,60,207352
+"Paris, France",84,3,188000
+"Atlanta, GA",83,65,162826
+"Long Beach, CA",80,80,162182
+California,77,65,186864
+Remote - Worldwide,76,4,144675
+"Starbase, TX",74,14,147946
+"Seoul, South Korea",73,4,175750
+"Bastrop, TX",70,23,164728
+Texas,69,60,186221
+"Dallas, TX",65,49,170918
+"Warsaw, Poland",64,8,161556
+"Amsterdam, Netherlands",63,9,223996
+"Memphis, TN",60,7,141714
+"Sydney, Australia",58,15,223387
+"Tokyo, Japan",58,2,212640
+"Berlin, Germany",57,8,182966
+"Prague, Czech Republic",56,1,63500
+"Menlo Park, CA",54,54,233768
 "Cedar Rapids, United States",54,0,
-"Menlo Park, CA",53,51,236794
-"Berlin, Germany",52,9,184820
-Massachusetts,51,38,189585
-Maryland,50,44,179566
-"El Segundo, CA",50,49,168700
-"Prague, Czech Republic",50,3,67333
-"Foster City, CA",50,42,240939
-"Melbourne, Australia",49,8,188797
+"Nashville, TN",53,9,144539
+"Munich, Germany",53,8,193049
+"Arlington, VA",53,53,148895
+"Colorado Springs, CO",53,50,152641
+"El Segundo, CA",51,50,168670
+Florida,50,49,162739
+Germany,50,19,211751
+"Los Angeles, CA",49,43,183538
 "Tucson, AZ",49,3,136571
+Spain,49,15,210402
 Greater Seattle Area,49,49,180728
-"Colorado Springs, CO",47,44,153040
-"Huntsville, AL",47,44,142948
-Remote - United Kingdom,46,8,158282
-North Carolina,42,27,198411
-Remote - California,42,18,218733
-"Gurugram, India",42,2,205500
-Colorado,41,32,174353
-Germany,41,15,205795
-"Mexico City, Mexico",40,5,328925
+Maryland,48,42,180563
+Virginia,48,43,179411
+"Foster City, CA",48,42,242646
+"San Diego, CA",46,46,151719
+"Melbourne, Australia",45,12,188780
+"Taipei, Taiwan",44,0,
+"Huntsville, AL",44,41,141202
+India,43,5,215000
+Remote - United Kingdom,43,11,162416
+Massachusetts,42,29,189694
+Poland,42,9,196094
+"Gurugram, India",42,3,191133
+Europe,41,4,187250
+Colorado,40,31,177407
 "Santa Clara, CA (Remote)",40,2,210700
-Remote - Americas,39,0,
-"Shanghai, China",37,0,
-"Barcelona, Spain",36,4,91641
-"Herndon, VA",36,34,155504
-"Fort Collins, CO",36,35,165931
-"Vancouver, British Columbia, Canada",36,22,169493
-Poland,36,4,187338
-Europe,36,3,206500
-New Jersey,34,32,184126
-"Charlotte, NC",34,24,163255
-Spain,34,14,210152
-Illinois,33,28,183326
-"San Francisco, CA (Remote)",33,29,252985
-Georgia,32,24,184549
-"Chennai, India",32,0,
+Remote - Americas,38,0,
+"Herndon, VA",38,37,155458
+"Mexico City, Mexico",37,3,145058
+"Fort Collins, CO",36,35,165831
+Netherlands,36,17,203471
+North Carolina,35,20,203908
+Remote - California,35,10,236807
+"Bucharest, Romania",34,2,271250
+"Barcelona, Spain",32,2,92000
+"San Francisco, CA (Remote)",32,27,258312
 "Woburn-Wb, United States",32,0,
-"Remote - San Francisco, CA",32,29,277982
-"Bucharest, Romania",32,2,181750
-"Annapolis Junction, MD",31,31,151944
-"St. Louis, MO",31,29,163707
-Netherlands,31,17,204816
-EMEA,30,1,192411
-Remote - EMEA,29,1,205000
-Australia,29,11,206855
-"Montreal, Quebec, Canada",29,19,239295
-"Broomfield, CO",29,28,166429
-Alabama,29,27,188368
-"Raleigh, NC",28,20,157894
-Oregon,28,23,183440
-Remote - Texas,28,6,178885
-"Office, Israel",28,0,
-"Budapest, Hungary",27,3,131667
-"Jersey City, NJ",27,14,158325
-"Fort Meade, MD",27,27,172426
-"South San Francisco, CA",27,21,189714
-Remote - India,27,2,231738
-APAC,27,1,192411
-Portugal,27,12,207006
-"Livingston, NJ",26,26,190788
-"Columbus, OH",25,17,163175
-"Canberra, Australia",25,4,136684
-"Lisbon, Portugal",25,0,
+"Remote - San Francisco, CA",32,31,273613
+"Vancouver, British Columbia, Canada",31,16,158297
+"Charlotte, NC",31,22,145568
+Portugal,31,13,219810
+"Annapolis Junction, MD",30,30,152359
+"Livingston, NJ",30,30,193250
+Australia,29,10,206165
+"Jersey City, NJ",29,14,158325
+"Shanghai, China",29,1,179000
+"Fort Meade, MD",29,29,171856
+"St. Louis, MO",29,26,160013
+New Jersey,28,26,182658
+"Montreal, Quebec, Canada",28,17,240388
+"Chennai, India",28,1,187500
+Illinois,28,23,191232
+Italy,28,10,228568
+Alabama,28,26,188102
+"Auckland, New Zealand",27,3,145450
+"Columbus, OH",27,18,149055
+Remote - EMEA,27,1,205000
+"Budapest, Hungary",27,2,137500
+"Raleigh, NC",27,15,151891
+"Broomfield, CO",26,25,170880
+"Stockholm, Sweden",26,5,252413
+Remote - Texas,26,3,219133
+"Madrid, Spain",25,3,171204
+"Office, Israel",25,0,
 "Bethesda, MD",25,25,163626
-"Irvine, CA",25,17,170462
-"Newark, NJ",24,15,172283
-"Oakland, CA",24,24,187967
-"Stockholm, Sweden",24,6,245969
-"Madrid, Spain",23,0,
+"Canberra, Australia",24,4,136684
+Georgia,24,17,196154
+EMEA,24,0,
+"Ho Chi Minh City, Vietnam",23,0,
+Oregon,23,18,189148
+"Houston, TX",23,13,138500
 Usa Dc Washington,23,23,173212
-In-Office,22,8,223125
-"Auckland, New Zealand",22,3,175778
-"Fort Belvoir, VA",22,22,149915
-Americas,22,21,205602
-"Zürich, Switzerland",22,5,230350
-"Ho Chi Minh City, Vietnam",22,0,
-"Houston, TX",22,13,154121
+"Newark, NJ",23,15,165663
+"Mumbai, India",22,6,184664
+"Oakland, CA",22,22,196956
+"Kuala Lumpur, Malaysia",22,0,
+APAC,22,1,240000
+Ukraine,22,0,
+France,22,8,205269
 Remote - Washington,22,0,
-"Waltham, MA",22,22,176643
-Ohio,22,17,162471
-"Philadelphia, PA",22,18,184538
+In-Office,21,7,228500
 "Office, Canada",21,21,198812
+"Lisbon, Portugal",21,0,
+Ohio,21,15,168979
+"Fort Belvoir, VA",21,21,149107
 "Cluj-Napoca, Romania",21,0,
 "Timisoara, Romania",21,0,
-"Plano, TX",20,4,157563
-"Columbia, MD",20,20,151526
-"Tampa, FL",20,16,157166
-"Kuala Lumpur, Malaysia",20,0,
-"São Paulo, Brazil",20,1,62369
-"Mumbai, India",20,2,207850
-"Las Vegas, NV",20,20,182353
-"Bristol, United Kingdom",19,0,
-Remote - Germany,19,0,
+"Zürich, Switzerland",21,3,212000
+"Plano, TX",21,4,157563
+"Irvine, CA",21,14,175000
+"Remote - Amsterdam, Netherlands",21,0,
+"South San Francisco, CA",21,17,200224
+"Waltham, MA",20,20,170220
+Americas,20,20,217335
+Remote - India,20,1,260993
 "Riga, Latvia",19,1,63500
-Remote - Poland,19,8,63850
+Remote - Poland,19,8,62025
+Remote - Germany,19,0,
+"Cape Canaveral, FL",19,4,152500
+"Southaven, MS",19,0,
+"Pittsburgh, PA",19,10,192073
 "Space Coast, FL",19,18,193229
+"Noida, India",18,0,
+Ireland,18,6,192233
+Romania,18,1,171850
+"Columbia, MD",18,18,152418
 "Alexandria, VA",18,18,152364
-"Braga, Portugal",18,0,
-"Miami, FL",18,13,183491
-"Southaven, MS",18,0,
-Italy,18,7,221125
-"Sterling, VA",17,17,137468
-Remote - Any State,17,17,151638
-Usa Va Chantilly,17,17,195154
-"Norfolk, VA",17,17,143764
-"Pittsburgh, PA",17,12,198646
-"Somerville, MA",17,16,149219
-"Ashville, OH",17,17,160825
-"Cape Canaveral, FL",17,4,145625
 "Espoo, Finland",17,0,
-"Belgrade, Serbia",17,7,276457
-Pennsylvania,16,13,198389
-Israel,16,3,205442
-Ukraine,16,0,
-Michigan,16,13,183934
-Remote - Ireland,16,1,187200
-"Noida, India",16,0,
-"Portland, OR",16,16,168466
-"Honolulu, HI",16,14,177240
-France,16,5,201765
+Remote - Any State,17,17,151638
+"Sterling, VA",17,17,137468
+Usa Va Chantilly,17,17,195154
+"Phoenix, AZ",17,15,188504
+Israel,17,2,192500
+"Belgrade, Serbia",17,7,298357
+"São Paulo, Brazil",17,0,
+"Norfolk, VA",17,17,143764
+"Stuttgart, Germany",16,10,129813
+Remote - APAC,16,0,
+"Honolulu, HI",16,14,180283
+"Geneva, Switzerland",16,0,
+"Austin, TX (Remote)",16,8,229809
+"Tampa, FL",16,12,159096
+Japan,16,1,155000
+"Coimbatore, India",16,0,
+"Somerville, MA",16,15,137900
 "Tewksbury-Tb, United States",16,0,
-"Phoenix, AZ",15,15,186497
-"Springfield, VA",15,15,147833
-"Stuttgart, Germany",15,9,127892
-"Ontario, Canada",15,7,169797
-"San Antonio, TX",15,15,138819
-Remote - Spain,15,6,46667
-"Coimbatore, India",15,0,
+"Las Vegas, NV",15,13,177952
+"Springfield, VA",15,15,145297
 Remote - Any Location,15,15,159157
-Ireland,15,4,194381
-"Malmö, Sweden",15,0,
-Remote - North Carolina,15,5,216111
-Remote - Illinois,15,7,204535
-"Geneva, Switzerland",15,0,
-"Austin, TX (Remote)",15,7,226996
-Japan,15,1,155000
-"Remote - Amsterdam, Netherlands",15,0,
-Connecticut,15,14,182767
-"Ho Chi Minh, Vietnam",15,0,
-Minnesota,14,9,167753
-"Suzhou, China",14,0,
+"San Antonio, TX",15,15,139403
+Pennsylvania,15,12,204651
+LATAM,15,6,193500
+Based,15,0,
 "Omaha, NE",14,11,170041
-Usa Va Falls Church,14,14,190640
-Remote - APAC,14,0,
-"Yokneam, Israel",14,0,
-LATAM,14,6,195667
-"Vilnius, Lithuania",14,1,167500
+Michigan,14,12,184158
+Remote - Colorado,14,5,191836
 Usa Md Annapolis Junction,14,14,176050
-San Juan,13,0,
-Remote - Australia,13,2,163500
-"New York, NY (Remote)",13,13,273646
-"Ashburn, VA",13,13,154800
-Remote - Europe,13,3,220100
+Remote - Australia,14,1,210000
+"Ashville, OH",14,14,156423
+Usa Va Falls Church,14,14,190640
+"hosur road bangalore, India",14,0,
+"Ashburn, VA",14,14,163361
+"Philadelphia, PA",14,10,191887
+"Yokneam, Israel",14,0,
+"British Columbia, Canada",13,5,217310
+"Vilnius, Lithuania",13,1,167500
+"Tel Aviv District, Israel",13,0,
+Remote - Illinois,13,5,198726
 Usa Fl Macdill Afb,13,13,122531
-Brazil,13,1,51000
 Usa Va Herndon,13,13,184867
-"Aurora-S, United States",13,0,
-"Remote - Ontario, Canada",13,7,212585
-"Plano, United States",13,0,
-Remote - Colorado,13,4,206030
-"hosur road bangalore, India",13,0,
+San Juan,13,0,
+Remote - Spain,13,6,43333
+"Manchester, United Kingdom",13,1,152100
+Office,13,7,194286
+"Ontario, Canada",13,8,197540
+Minnesota,13,8,161062
 "El Segundo-E, United States",13,0,
-Ind,13,0,
-"Hybrid - San Francisco, CA",13,12,268250
-"Toulouse, France",13,6,179000
-"British Columbia, Canada",12,5,213900
+"Warszawa, Poland",13,0,
+"Plano, United States",13,0,
+Remote - North Carolina,13,2,222721
+"Aurora-S, United States",13,0,
+"Remote - Ontario, Canada",12,6,218647
+"Bristol, United Kingdom",12,0,
+"Tysons, VA",12,12,127106
+"Kraków, Poland",12,1,104000
+"New York, NY (Remote)",12,12,279723
+"Malmö, Sweden",12,0,
+Pleasanton,12,11,166591
+Costa Rica,12,0,
+International,12,12,104255
+Brazil,12,1,232750
 Remote - 6314,12,12,137179
 Teleworker Us,12,12,137179
-International,12,12,104255
-Arizona,12,12,205895
-"Manchester, United Kingdom",12,0,
-"Tel Aviv District, Israel",12,0,
-Remote - Massachusetts,12,6,184984
-Tennessee,12,11,175836
-Pleasanton,12,11,166591
-"Remote - New York, NY",12,11,237902
-Maine,12,11,168222
-"Shiloh, IL",11,11,76626
-"Washington, DC (Remote)",11,11,227180
-Utah,11,10,193684
-"Manila, Philippines",11,0,
-"Spring, TX",11,0,
-7000 Target Pkwy N,11,11,178682
-Mexico,11,2,667250
+"Braga, Portugal",12,0,
+"Hybrid - San Francisco, CA",12,11,274409
 "Brisbane, Australia",11,0,
-"Redwood City, CA",11,11,216091
-"Pittsburgh, PA (Remote)",11,11,218977
-"Boulder, CO",11,11,164455
+"Brno, Czech Republic",11,0,
+"Manila, Philippines",11,0,
+Connecticut,11,10,187604
 "Ft Wayne, United States",11,0,
-"Santa Ana, CA",11,11,176589
+Utah,11,10,190579
+"Iași, Iceland",11,0,
 "Berkeley, MO",11,11,144791
-"Abilene, TX",11,0,
-"GLASGOW, United Kingdom",11,0,
-"Cambridge, United Kingdom",10,0,
-"Boise, Indonesia",10,0,
-"Louisville, KY",10,9,144794
-"Rome, NY",10,10,141395
-"Laurel, MD",10,10,139839
-New York,10,8,184082
-"Beijing, China",10,0,
-"Lexington, MA",10,10,140260
-"Mckinney, United States",10,0,
-"Ottawa, Ontario, Canada",10,8,239431
-"Quincy, MA",10,9,138813
-Office,10,7,198929
-Remote - Virginia,10,3,246108
+"Spring, TX",11,0,
+Arizona,11,11,205181
+"Miami, FL",11,10,183420
+"Lanham, MD",11,0,
+"Shiloh, IL",11,11,76626
+"Campinas, Brazil",11,0,
+Remote - Japan,11,0,
+"Portland, OR",11,10,166849
+Greece,11,2,117175
+Bulgaria,11,0,
+"Ottawa, Ontario, Canada",11,7,238993
+7000 Target Pkwy N,11,11,178682
+Remote - Europe,11,0,
+Malaysia,10,1,168050
+"Beijing, China",10,1,168050
+"North Bethesda, MD",10,10,183150
 "Hazelwood, MO",10,10,135495
-"Hill AFB, UT",10,10,137945
-"Lanham, MD",10,0,
-Indiana,10,9,163287
-"Milan, Italy",10,2,244100
-"Campinas, Brazil",10,0,
+New York,10,9,182740
+"Boise, Indonesia",10,0,
+"Seattle, WA (Remote)",10,8,202311
+Sweden,10,2,217828
+Mexico,10,0,
+Remote - Colombia,10,2,201900
+Remote - Ireland,10,1,192600
+"Ho Chi Minh, Vietnam",10,0,
+"Mckinney, United States",10,0,
+"Ljubljana, Slovenia",10,0,
+"Laurel, MD",10,10,139839
+Ind,10,0,
+"Lexington, MA",10,10,140260
 "Marlborough-Ma, United States",10,0,
-"Lone Tree, CO",10,10,145148
-"Hanover, MD",9,9,165828
-"Mohali, India",9,0,
-"Tysons, VA",9,9,123086
-"Lorton, VA",9,9,146258
-"Ft. Collins, CO",9,0,
+Remote - Virginia,10,3,246108
+"Washington, DC (Remote)",10,10,227108
+"Suitland, MD",10,10,143770
+"Rome, NY",10,10,141395
+"Louisville, KY",9,9,144794
+"Detroit, MI",9,5,177011
 Usa.Va.Reston,9,9,194461
-"New York, NY (Hybrid)",9,8,217247
-"Cork, Ireland",9,1,213500
-Remote - Colombia,9,2,201900
-"Andover-An, United States",9,0,
-"Fayetteville, NC",9,9,148167
-Remote - Georgia,9,5,203947
 "O'Fallon, MO",9,7,162786
-"Seattle, WA (Remote)",9,8,202311
-"Remote - Bengaluru, India",9,0,
-Deliveroo,9,0,
-"Detroit, MI",9,9,182566
-Irving Texas United States,9,8,170788
-"Suitland, MD",9,9,145117
-"Kraków, Poland",9,1,104000
-"Huntsville, United States",9,0,
-Costa Rica,9,1,51000
-"North Bethesda, MD",9,9,179056
-"Remote - Washington, DC",9,8,194444
-Kansas,9,8,172188
-Remote - Japan,9,1,142435
+"Boulder, CO",9,9,165278
+"Ft. Collins, CO",9,0,
+Remote - Brazil,9,0,
 Usa Va Springfield,9,9,134075
+"Redwood City, CA",9,8,194375
+"Remote - Washington, DC",9,8,209631
+"Huntsville, United States",9,0,
+Switzerland,9,2,190000
+"Fayetteville, NC",9,9,148167
 "Goleta-H, United States",9,0,
-"Abu Dhabi, UAE",9,0,
-"Iași, Romania",9,0,
-Pune Maharashtra India,8,0,
+"Lone Tree, CO",9,9,138442
+"Hanover, MD",9,9,165828
+Irving Texas United States,9,8,170788
+"Cork, Ireland",9,2,210775
+"Hill AFB, UT",9,9,140756
+"Toulouse, France",9,6,178000
+"Woodinville, WA",9,5,120392
+Hungary,9,1,171850
+"Andover-An, United States",9,0,
+"Dubai, UAE",8,1,168050
 "Linthicum, MD",8,8,194500
-District of Columbia,8,6,191990
-"London, United Kingdom (Remote)",8,0,
+Remote - Georgia,8,4,193481
+Tennessee,8,7,185420
+"Poznań, Poland",8,2,63500
+"Lorton, VA",8,8,148341
+Remote - Netherlands,8,0,
+"Santa Ana, CA",8,8,176498
 "Aurora, CO",8,8,156878
-"Durham, NC (Hybrid)",8,8,206675
-"Central, United States",8,8,202751
-Remote - Mexico,8,2,166618
-"Cary, NC",8,4,202413
-Romania,8,0,
-Columbia,8,8,144875
-"Poznań, Poland",8,3,67333
+"Richmond, VA",8,8,125681
 "Beavercreek, OH",8,7,139928
-Remote - Oregon,8,3,134153
+Finland,8,1,210000
 "Shenzhen, China",8,0,
-Petach Tikva,8,0,
-"Brno, Czech Republic",8,0,
 "Pearl Harbor, HI",8,8,106035
+"Kansas City, MO",8,6,120427
+Pune Maharashtra India,8,0,
+"Littleton, CO",8,8,144925
+Remote - Florida,8,4,224795
+Petach Tikva,8,0,
+Remote - Massachusetts,8,2,167317
+"San Francisco, CA (Hybrid)",8,7,227143
 "Odenton, MD",8,8,158547
+"Durham, NC (Hybrid)",8,8,206675
+"Belfast, United Kingdom",8,0,
+"Golden, CO",8,8,173438
 "Hampton, VA",8,8,116164
-"Novi Sad, Serbia",8,1,192411
-"Toronto, United States",8,8,209375
-"Woodinville, WA",8,4,121115
-South Carolina,7,7,207463
-Cardiff,7,0,
-6805 Ayala Ave,7,0,
-"Midland, TX",7,0,
-Ind19-01-Bengaluru-Epip 122 Phase Ii,7,0,
-"Minneapolis, MN",7,6,173099
-Remote - Brazil,7,0,
-"Northeast, United States",7,7,222418
-"Gaithersburg, MD",7,7,157080
-Greece,7,3,135400
-"Wuxi, China",7,0,
-Remote - Netherlands,7,0,
-"Lisboa, Portugal",7,0,
-"Durham, NC",7,1,242000
-"Westford, TX",7,0,
+"Abu Dhabi, UAE",8,0,
+Maine,8,7,177563
 Sofia,7,1,198450
-Bulgaria,7,0,
-Mys,7,0,
+"Oakville, Ontario, Canada",7,0,
+Denmark,7,0,
+Kansas,7,6,183750
+"Brașov, Romania",7,0,
+"Quincy, MA",7,6,139293
+"Dublin, CA",7,7,256757
+"Remote - New York, NY",7,7,255502
 "Fab 10A, Singapore",7,0,
-Hillsboro,7,6,182753
-Remote - Florida,7,4,224795
-"Golden, CO",7,7,174643
-"College Park, MD",7,7,164497
-Foster City,7,7,209064
-"Ljubljana, Slovenia",7,0,
-"Milpitas, CA",7,2,154850
-"Baltimore, MD",7,7,166746
-"Belfast, United Kingdom",7,0,
 "Austin, Canada",7,7,196429
-"San Francisco, CA (Hybrid)",7,6,216667
-"Littleton, CO",7,7,149429
-"Stennis Space Center, MS",6,2,99850
-"Richmond, VA",6,6,135242
-"Dublin, CA",6,6,218200
-"Albuquerque, NM",6,6,123439
-New Mexico,6,6,168121
-"Sarasota, FL",6,6,123633
-"West Coast, United States",6,6,204800
+"Toronto, United States",7,7,196429
+"New York, NY (Hybrid)",7,6,215496
+6805 Ayala Ave,7,0,
+"Durham, NC",7,1,242000
+New Mexico,7,6,168121
+"Midland, TX",7,0,
+"Abilene, TX",7,0,
+Remote - Us: Select Locations,7,7,211314
+Remote - Canada: Select Locations,7,7,222700
+"Bogotá, Colombia",7,0,
+Czech Republic,7,0,
+"Westford, TX",7,0,
+Indiana,7,5,161567
+"Lisboa, Portugal",7,0,
+"Gaithersburg, MD",7,7,157080
+Foster City,7,7,209064
+Hillsboro,7,6,182753
+Ind19-01-Bengaluru-Epip 122 Phase Ii,7,0,
+Deliveroo,7,0,
+"Baltimore, MD",7,7,180646
+South Carolina,6,6,210243
+"Cambridge, United Kingdom",6,0,
+Remote - New York,6,2,164241
+"Waterloo, Ontario, Canada",6,1,231250
+Remote - Sweden,6,0,
+Cze,6,0,
+"Northeast, United States",6,5,223040
+"College Park, MD",6,6,169830
+"Lexington, KY",6,6,190333
+Remote - France,6,0,
+"Seal Beach, CA",6,6,147000
+"Crystal City, VA",6,6,163400
+"Dayton, OH",6,5,131283
 Usa Ne Offutt Afb,6,6,150516
-Gbr,6,1,150000
-"Bogotá, Colombia",6,0,
+"Remote - Atlanta, GA",6,5,205510
+"Milan, Italy",6,2,219875
+Mys,6,0,
+Norway,6,2,190925
+Serbia,6,0,
 "Karnataka, India",6,0,
-Dallas Infomart Office Dai,6,0,
-"Remote - London, United Kingdom",6,0,
-"Alberta, Canada",6,4,213938
+"Milpitas, CA",6,1,226500
+Remote - Oregon,6,1,141300
+"Albuquerque, NM",6,5,123451
+"Hanoi, Vietnam",6,0,
 Taichung,6,0,
-Denmark,6,2,222538
+"Andover, MA",6,0,
 "Office, India",6,0,
 Bangalore Bagmane Tech Park,6,0,
-"Dayton, OH",6,5,131283
-"Andover, MA",6,0,
-Wisconsin,6,2,158171
-Oklahoma,6,6,145484
-"Aveiro, Portugal",6,0,
-"Frisco, TX",6,5,201856
+Gbr,6,1,150000
+"Northbrook, IL",6,0,
+Dallas Infomart Office Dai,6,0,
 Usa Va Mclean,6,6,183809
-Switzerland,6,3,203775
-"Berkeley, CA",6,5,209221
-"Cluj, Romania",6,0,
-"Seal Beach, CA",6,6,147000
+District of Columbia,6,4,178111
+"Pittsburgh, PA (Remote)",6,6,250500
 Usa Md Bethesda,6,6,151514
+"Aveiro, Portugal",6,0,
+"Sarasota, FL",6,6,123633
+"Frisco, TX",6,5,201856
+"GLASGOW, United Kingdom",6,0,
 "Bloomington, MN",5,0,
-"Adelphi, MD",5,5,152205
-"Fort Bragg, NC",5,5,145710
-Kirkland,5,4,264563
-"El Segundo-R, United States",5,0,
-"Vienna, Austria",5,0,
-"Kansas City, MO",5,5,130513
-"Penang, Malaysia",5,0,
-"Alexandria, United States",5,0,
-Plano,5,4,152450
-"Netanya, Israel",5,0,
-Cze,5,0,
-Remote - Sweden,5,0,
-Bangalore Office Bls2,5,0,
-Finland,5,1,231325
-"Nova Scotia, Canada",5,3,220250
-"San Francisco, Canada (Hybrid)",5,5,199499
-"Kitchener-Waterloo, Ontario, Canada",5,5,241000
-"Linz, Austria",5,0,
-"Leesburg, VA",5,5,133390
-"Fab 16, Taiwan",5,0,
-Durham,5,0,
-Revaler Straße 28-31,5,0,
-"Seattle, WA (Hybrid)",5,5,163000
-"Sofia, Bulgaria",5,1,63500
-Remote - New York,5,1,190781
-"Northbrook, IL",5,2,110000
-Remote - Belgium,5,1,231325
-Remote - France,5,1,223050
-Malaysia,5,0,
-Hong Kong,5,0,
-"Gdańsk, Poland",5,1,300000
-"Warszawa, Poland",5,1,300000
-"Nashua, NH",5,4,155250
-"Madison, WI",5,4,175875
-Ind:Ka:Bangalore,5,0,
-"Bothell, WA",5,5,198695
-"Lexington, KY",5,5,187400
-"Remote - Austin, TX",5,4,222139
-"Mechanicsburg, PA",5,5,147920
-"Frankfurt, Germany",5,1,80000
-Namer,5,4,177250
 "Berkeley Heights, NJ",5,5,147590
-"Alpharetta, GA",5,2,155725
-"Quebec, Canada",5,3,214333
+"Alberta, Canada",5,3,226667
 "Guadalajara, Mexico",5,0,
-Washington,5,4,170563
-Remote - Us: Select Locations,5,5,208980
-Remote - Canada: Select Locations,5,5,208980
-"MSB, Singapore",5,0,
-"Ovar, Portugal",5,0,
 "Delhi, India",5,0,
-"Richardson-C, United States",5,0,
+"Southampton, United Kingdom",5,0,
+"Gdańsk, Poland",5,0,
+"Seattle, WA (Hybrid)",5,5,163000
+"Bayan Lepas, Malaysia",5,0,
+"Tel-Aviv, Israel",5,0,
+"Cluj, Romania",5,0,
+"Penang, Malaysia",5,0,
+"West Coast, United States",5,5,208095
+Croatia,5,0,
+"Adelphi, MD",5,5,152205
+Bangalore Office Bls2,5,0,
 Remote - Connecticut,5,4,209811
-"Riyadh, Saudi Arabia",5,0,
-Remote - Singapore,5,0,
-"Brașov, Romania",5,0,
-"Central, Singapore",5,0,
+"Thành phố Hồ Chí Minh, Vietnam",5,0,
+"Bothell, WA",5,5,198695
+"Leesburg, VA",5,5,133390
+"Sofia, Bulgaria",5,1,63500
+"Netanya, Israel",5,0,
+"Fort Bragg, NC",5,5,145710
+"Berkeley, CA",5,4,207776
 Strava Sf,5,5,218573
-"Raanana, Israel",5,0,
+"Richardson-C, United States",5,0,
+"Pasadena, CA",5,5,141316
+Remote - Arizona,5,2,178286
+Durham,5,0,
+"Fab 16, Taiwan",5,0,
+Wisconsin,5,2,158171
+"Central, United States",5,5,205015
+"MSB, Singapore",5,0,
+Belgium,5,0,
+Ind:Ka:Bangalore,5,0,
+"Alpharetta, GA",5,2,155725
+Hong Kong,5,0,
+Oklahoma,5,5,135105
 Telangana,5,0,
 Hyderabad Hitec City Raidurg,5,0,
-"Cambridge, MA",4,4,149975
-"Cupertino, CA",4,2,216662
-"Crystal City, VA",4,4,157825
-"Aberdeen Proving Ground, MD",4,4,158775
+"Central, Singapore",5,0,
+"Torrance, CA",5,3,150000
+"Kitchener-Waterloo, Ontario, Canada",5,5,211750
+"Mechanicsburg, PA",5,5,147920
+"Alexandria, United States",5,0,
+Plano,5,4,152450
+"El Segundo-R, United States",5,0,
+"Nova Scotia, Canada",4,2,242500
+"Frankfurt, Germany",4,2,113550
+"Office, Bulgaria",4,1,198450
+Frankfurt Am Main,4,0,
+"Golden Agri Plaza, Singapore",4,0,
 All,4,0,
+"Daytona Beach, FL",4,4,139675
+Remote - Belgium,4,0,
+"Mohali, India",4,0,
 "Kondapur, India",4,0,
 Aguadilla,4,0,
-Usa Az Fort Huachuca,4,4,104929
-"Dubai, UAE",4,0,
-"Tel-Aviv, Israel",4,0,
-"Addison, TX (Hybrid)",4,4,226750
-"Bellevue, WA (Hybrid)",4,4,238500
-"Walnut Creek, CA (Hybrid)",4,4,238500
-"Southeast, United States",4,4,217307
-"San Jose, Costa Rica",4,0,
-Rhode Island,4,4,205822
-"Springfield, United States",4,0,
-"Chatsworth, CA",4,0,
-"Linthicum Heights, MD",4,4,180000
-"West Valley City, United States",4,0,
-1128 W 2400 S ~ Bldg 338,4,0,
-"Bayan Lepas, Malaysia",4,0,
-"Headquarters- Maryland, United States",4,4,133375
-Serbia,4,1,231325
-"Buenos Aires, Argentina",4,0,
-"Office, Bulgaria",4,1,198450
+North America,4,2,190500
+"Suffolk, VA",4,4,101678
 Chennai Tamil Nadu India,4,0,
-"McGregor, TX",4,2,125000
+"Pryor, OK",4,2,113480
+"Buenos Aires, Argentina",4,0,
+"Linz, Austria",4,0,
+"Phoenix Aquila, India",4,0,
+"London, United Kingdom (Remote)",4,3,259033
+"Remote - Boston, MA",4,4,333750
+"Riyadh, Saudi Arabia",4,0,
+"Remote - Seattle, WA",4,4,204023
+Usa Va Quantico,4,4,133993
+"Ovar, Portugal",4,0,
+Remote - Alabama,4,4,219413
+Rhode Island,4,4,205822
+"Raanana, Israel",4,0,
+"Salt Lake City, UT",4,4,130824
+"Tempe, AZ",4,3,134117
+"Aberdeen Proving Ground, MD",4,4,158775
+"Southern Pines, NC",4,0,
 Remote - Usa Ct,4,0,
-Usa Va Reston,4,4,171418
-Remote - Arizona,4,1,102533
-"Ciudad Autónoma de Buenos Aires, Argentina",4,0,
-Digital,4,1,141900
-China,4,0,
-"Pasadena, CA",4,4,121423
-"Remote - Santa Clara, CA",4,4,207000
-"Warner Robins, GA",4,4,123450
-"Rio De Janeiro, Brazil",4,2,69000
-Sweden,4,1,231325
-"Daytona Beach, FL",4,4,139675
-"Southampton, United Kingdom",4,0,
-"Eglin AFB, FL",4,4,149663
+"Novi Sad, Serbia",4,0,
+"Quebec, Canada",4,3,222967
+"Madison, WI",4,3,205333
+"Cupertino, CA",4,2,216662
 Ind-Gurgaon,4,0,
-"Remote - Seattle, WA",4,4,209023
-"Remote - Atlanta, GA",4,3,234683
+Namer,4,3,167833
+"Augusta, GA",4,4,130388
+Home,4,0,
+"Ciudad Autónoma de Buenos Aires, Argentina",4,0,
+Remote - Mexico,4,1,196200
+Remote - Singapore,4,0,
+"1530 FM 973 Taylor, TX",4,4,120643
+Usa Va Reston,4,4,171418
 Customer Site,4,1,138700
+"Stennis Space Center, MS",4,1,107000
+"Cambridge, MA",4,4,149975
+Revaler Straße 28-31,4,0,
 "Oklahoma City, OK",4,4,128169
+Usa Az Fort Huachuca,4,4,104929
 "Ford Island, HI",4,4,153200
 "Tinker AFB, OK",4,4,153200
+"West Valley City, United States",4,0,
+1128 W 2400 S ~ Bldg 338,4,0,
+"Springfield, United States",4,0,
+Digital,4,1,141900
+"Addison, TX (Hybrid)",4,4,226750
+China,4,0,
 "Mayfield Heights, OH",4,3,139767
 "Milwaukee, WI",4,2,149200
-North America,4,2,190500
-"Fort Walton Beach, FL",4,4,138863
-Usa Va Quantico,4,4,133993
-"Fremont, CA",4,3,211667
-"1530 FM 973 Taylor, TX",4,4,120643
-Remote - Alabama,4,4,219413
-"Southern Pines, NC",4,0,
-"Toronto, United States (Remote)",4,1,225000
-"Golden Agri Plaza, Singapore",4,0,
 "Largo, United States",4,0,
-"Southfield, MI",4,0,
-"Remote - Boston, MA",4,4,323750
-"Phoenix Aquila, India",4,0,
-"Waterloo, Ontario, Canada",4,1,231250
-"Torrance, CA",4,2,201075
-Remote - Italy,4,0,
-Frankfurt Am Main,4,0,
-"Colombo, Sri Lanka",4,0,
-"Denver, Colombia (Hybrid)",4,4,215875
-"Da Nang, Vietnam",4,0,
-"Bandung, Indonesia",4,0,
+"Warner Robins, GA",4,4,123450
 Wilmington,4,4,147224
-"Norwood, MA",3,3,167350
-300,3,0,
-"Cavite Jp, Philippines",3,0,
-Remote - 999,3,3,149333
-Usa Hi Camp Smith,3,3,149309
-"Charleston, SC",3,2,121225
+"Bellevue, WA (Hybrid)",4,4,238500
+"Walnut Creek, CA (Hybrid)",4,4,238500
+"Colombo, Sri Lanka",4,0,
+"Marina Del Rey, CA",3,3,232500
+"Burlington, MA",3,3,119850
+"Hamburg, Germany",3,1,147100
+Usa Va Fort Belvoir,3,3,134576
+"Sandy, UT",3,3,150112
 Usa Nc Fort Bragg,3,3,121781
-Remote - Pennsylvania,3,1,396000
-"Hamburg, Germany",3,0,
-"MacDill AFB, FL",3,3,115100
+"Helsinki, Finland",3,0,
+Remote - New Jersey,3,2,187125
+"Remote - Queensland, Australia",3,1,160500
+"Doha, Qatar",3,0,
+"Alkmaar, Netherlands",3,0,
+Usa Co Colorado Springs,3,3,181595
+"Franklin, LA",3,0,
+Remote - Portugal,3,0,
+Escazu,3,0,
+"Xi'an, China",3,0,
+Saudi Arabia,3,1,163338
+"Southfield, MI",3,0,
+Hybrid - Colombia,3,3,213042
 "Childress, TX",3,0,
 "Heredia, Costa Rica",3,0,
-Waukesha,3,0,
-"Longmont, CO",3,3,128000
-Saudi Arabia,3,2,197331
-"Charlottesville, VA",3,3,141883
-"Suffolk, VA",3,3,87904
-Remote - In The Us,3,3,182500
-Central Bohemian,3,0,
-Woonsocket,3,3,202395
-"Kaunas, Lithuania",3,0,
-"Hybrid - Toronto, Ontario, Canada",3,1,185000
-"Salt Lake City, UT",3,3,73356
-"Within Canada, United States",3,3,208383
-"Reading, United Kingdom",3,1,177500
-Blank,3,3,252384
-"Thành phố Hồ Chí Minh, Vietnam",3,0,
-"Bosnia, Hungary",3,0,
+Louisiana,3,3,138170
+Remote - Indiana,3,3,210455
+"Linthicum Heights, MD",3,3,183333
+"Salem, NH",3,2,122500
+Usa Va Fairfax,3,3,175000
+"MacDill AFB, FL",3,3,115100
+"Hayward, CA",3,3,197500
+"Burnaby, British Columbia, Canada",3,0,
+Hyderabad Sez,3,0,
+"Madrid, MD",3,0,
+"Dallas, TX (Remote)",3,2,232125
+"Ellendale, ND",3,1,85000
+"Portsmouth-Ps, United States",3,0,
+Remote - District of Columbia,3,2,206993
+"Da Nang, Vietnam",3,0,
+"Sibiu, Romania",3,0,
+"Târgu Mureş, MS",3,0,
+Remote - Israel,3,0,
+"Wuxi, China",3,0,
 "Cordoba, Argentina",3,0,
 Mississauga Ontario Canada,3,3,142733
 "Lexington Park, MD",3,3,110912
+"Łódź, Poland",3,0,
+"Plymouth, MI",3,0,
+New Hampshire,3,2,205773
+Missouri,3,3,209217
+"McGregor, TX",3,1,192500
+Kyiv,3,0,
+"Šimanovci, Serbia",3,0,
+"Norwood, MA",3,3,167350
+Colombia,3,0,
+Addison,3,2,181800
 "Hillsboro, CA",3,3,217947
-"Ellendale, ND",3,1,75000
+Remote - Pennsylvania,3,1,396000
+"Princeton, NJ",3,3,178683
+"Remote - London, United Kingdom",3,0,
 "New Delhi, India",3,0,
-"Orlando, FL",3,2,168482
 "Redmond, WA (Remote)",3,0,
-Remote - Portugal,3,0,
-"Greater Seattle Area, FL",3,3,132464
-Remote - Nevada,3,3,264833
+"Reading, United Kingdom",3,1,177500
+"Eagan, MN",3,3,117083
+Remote - North America,3,0,
+"Fremont, CA",3,2,210000
 "Basingstoke, United Kingdom",3,0,
+"Remote - Bengaluru, India",3,0,
+Nevada,3,3,177006
+"Eglin AFB, FL",3,3,142600
+"Hybrid - London, United Kingdom",3,1,265000
+"Longmont, CO",3,3,128000
+"Kiryat Ono, Israel",3,0,
+Us Virtual Location,3,3,75426
+"Wrocław, Poland",3,1,80000
+"Cary, NC",3,2,268576
+"Toronto, Ontario, Canada (Remote)",3,1,225000
+Waukesha,3,0,
+"Wilmington, DE",3,0,
+"Remote - Austin, TX",3,2,216528
+Remote - San Antonio   I,3,3,167735
+Remote - 999,3,3,149333
+"Vienna, Austria",3,0,
+Estonia,3,0,
+Latvia,3,0,
+Slovenia,3,0,
+Austria,3,0,
+Milan,3,0,
+"Kaunas, Lithuania",3,0,
+"European Union, Ukraine",3,0,
+Remote - In The Us,3,3,182500
+Columbia,3,3,146833
+Hinterm Hauptbahnhof 3-5,3,0,
 Epip Area,3,0,
 Eqp: Plot 111,3,0,
 112,3,0,
-Anz Region,3,0,
-Remote - Israel,3,1,190781
-Remote - District of Columbia,3,2,206993
-"College Station, TX",3,1,141250
-"Eagan, MN",3,3,117083
-"North Charleston, SC",3,3,151958
-Us Virtual Location,3,3,75426
+"Ann Arbor, MI",3,3,221667
+"Greater Seattle Area, FL",3,3,132464
+"Remote - Santa Clara, CA",3,3,208500
+Xx-Xx-Undisclosed,3,0,
+"Bandung, Indonesia",3,0,
 "Scott AFB, IL",3,3,138533
 "Wright Patterson AFB, OH",3,3,138533
-Louisiana,3,3,177714
-"Edinburgh, United Kingdom",3,0,
-"Perth, Australia",3,0,
-"Overland Park, KS",3,3,167362
-"Dallas, TX (Remote)",3,2,191625
-"Yokohama, Japan",3,0,
-"Victoria, Australia",3,0,
-"Hanoi, Vietnam",3,0,
-Hyderabad Sez,3,0,
-Usa Va Fairfax,3,3,175000
-"Boston, Canada",3,2,196750
-Nevada,3,3,177006
-"Queensland, Australia",3,2,236975
-Colombia,3,1,185000
-"Xi'an, China",3,0,
-Norway,3,1,231325
-Missouri,3,3,209217
-New Hampshire,3,2,205773
-Usa Va Fort Belvoir,3,3,134576
-Remote - San Antonio   I,3,3,167735
-Kyiv,3,0,
-"Berlin, United Kingdom",3,0,
-"Glendale, CA",3,0,
-"San Francisco, Canada (Remote)",3,3,251000
-"Atlanta, GA (Remote)",3,2,205938
+European Union,3,2,145000
+Remote - Italy,3,0,
 "Ka~ Sy No 2, India",3,0,
 2 Venkatala Village ~ Sy No 2,3,0,
 2 Venkatala Village,3,0,
-Engineering,3,1,212500
-"Augusta, GA",3,3,130650
-"Portsmouth-Ps, United States",3,0,
-"Berthoud, CO",3,2,169500
-"San Francisco, Canada",3,3,257500
-"Seattle, Canada",3,3,226883
-"Calgary, Alberta, Canada",3,0,
-Xx-Xx-Undisclosed,3,0,
-"Hybrid - Hyderabad, India",3,0,
-Remote - UAE,3,1,213000
-"Pryor, OK",3,1,76960
-"Taoyuan, Taiwan",3,0,
-"Hybrid - London, United Kingdom",3,1,265000
-"Ann Arbor, MI",3,3,221667
+"Barcelona, CT",3,1,63500
+"North Charleston, SC",3,3,151958
+"Edinburgh, United Kingdom",3,0,
+"Fort Walton Beach, FL",3,3,131817
 Brussels,3,0,
+Usa Hi Camp Smith,3,3,149309
 Usa Va Ashburn,3,3,101585
-Usa Co Colorado Springs,3,3,181595
 "Sterling, United States",3,0,
+"Glendale, CA",3,0,
 Warminster,3,0,
-"Helsinki, Finland",3,1,75000
-"Irving, TX",3,2,161625
-"Hayward, CA",3,3,184167
+"Victoria, Australia",3,0,
+Central Bohemian,3,0,
+300,3,0,
+Woonsocket,3,3,202395
+"Cavite Jp, Philippines",3,0,
+"Indianapolis, United States",3,0,
 "Tukwila, WA",3,2,138750
 "Johor Bahru, Malaysia",3,0,
-Remote - Cet ±4Hrs,3,0,
-"Indianapolis, United States",3,0,
-"Princeton, NJ",3,3,171667
-"Salem, NH",3,2,122500
-Indianapolis,3,2,183175
-"Basking Ridge, NJ",3,3,228250
-Addison,3,2,181800
 "Chippewa Falls, WI",2,0,
-"Fullerton, United States",2,0,
-Alameda,2,2,171000
-Yerevan,2,0,
-"Wallops Island, VA",2,2,88650
-"Huntingdon, United Kingdom",2,0,
-Belfast United Kingdom,2,0,
-"telengana, India",2,0,
-"Wood Dale, IL",2,0,
+"Marietta, GA",2,0,
+"Gothenburg, Sweden",2,1,190250
+"Cracow, Poland",2,1,80000
+Usa Nc Fort Liberty,2,2,143951
+Usa Ca Livermore,2,2,168447
+Prc,2,0,
 "Farnborough, United Kingdom",2,0,
-"Monterrey, Mexico",2,0,
-"Dalton, GA",2,1,74000
-"Manhattan, NY",2,2,195250
-"Sunset, UT",2,2,94900
+"Craiova, Romania",2,0,
 "All, AZ",2,0,
+"Béthune, France",2,0,
 Haryana,2,0,
 "Oslo, Norway",2,0,
-Usa Nc Fort Liberty,2,2,143951
-Pennington,2,2,151250
+Remote - Maryland,2,2,199500
+"Llanbedr, United Kingdom",2,0,
 "All, TN",2,0,
-"Aarhus, Denmark",2,0,
 "Diegem, Belgium",2,0,
-Singapore Singapore,2,0,
-"Scoresby, Australia",2,0,
-"Clarksburg, WV",2,2,116994
-"Ypsilanti, MI",2,2,143100
-Dell Ose,2,0,
-Ssir,2,0,
-"West, United States",2,2,125000
-"Remote - Chicago, IL",2,2,197313
-"USA-San Mateo, CA",2,2,172500
-"Florham Park, NJ",2,2,147575
-Remote - South Korea,2,0,
-"Burlington, MA (Remote)",2,1,110500
-Prague It Riverview,2,0,
-"Abstatt, Germany",2,0,
-"Bronshoj, Denmark",2,0,
-Remote - Argentina,2,2,230221
 "Danbury, CT",2,2,153625
-Abidjan,2,0,
-"Abuja, Nigeria",2,0,
-Accra,2,0,
-"Cape Town, South Africa",2,0,
-Kigali,2,0,
-"Lagos, Nigeria",2,0,
-Hinterm Hauptbahnhof 3-5,2,0,
-"All, MD",2,0,
-"Tel Aviv, Israel (Hybrid)",2,0,
-"St Petersburg, United States",2,0,
-"Hsinchu, Taiwan",2,0,
-Hungary,2,0,
-"Sparks, NV",2,1,117636
-"Moldova, Finland",2,0,
-Austria,2,0,
-Czech Republic,2,0,
-Croatia,2,1,231325
-Satellite Beach,2,2,175000
-"Office, Japan",2,0,
-Remote - North America,2,0,
-South America,2,0,
-"Dalian, China",2,0,
-"Vandenberg, CA",2,2,125000
-"Leixlip, Ireland",2,0,
-Remote - Us Tx,2,2,239313
-Remote - Bulgaria,2,0,
-Remote - Denmark,2,0,
-"Amphoe Si Maha Phot, Thailand",2,0,
-"Staines, United Kingdom",2,0,
-"Petah Tikva, Israel",2,0,
-Wyoming,2,2,223971
-"Des Moines, IA",2,0,
-Remote - South Carolina,2,0,
-"Update Location, United States",2,2,167850
-"Durham, CA (Remote)",2,0,
+Washington,2,1,195443
+"Scottsdale, IA",2,2,187750
+Des Moines,2,2,187750
+Hybrid - Canada,2,2,237750
+Dell Ose,2,0,
+Usa Va Arlington,2,2,157836
+Remote - Philippines,2,0,
+"Greater Seattle Area, AL",2,2,170679
+"Fullerton, United States",2,0,
+"Oxford, United Kingdom",2,0,
 "Remote - Bellevue, WA",2,2,178500
-"Kitsap, WA",2,2,153750
-Hun02-01-Budapest-Vaci Greens C,2,0,
+Remote - South Korea,2,0,
+"Remote - São Paulo, Brazil",2,1,173500
+"USA-San Mateo, CA",2,2,172500
+"Queensland, Australia",2,1,213750
+"Remote - Chicago, IL",2,2,170438
+"Florham Park, NJ",2,2,147575
+"Sunset, UT",2,2,94900
+Delaware,2,1,213750
+"Southeast, United States",2,2,236975
+Ssir,2,0,
+"Istanbul, Turkey",2,0,
+"Taguig, Philippines",2,0,
+"Mahwah, NJ",2,2,180750
+"Cacia, Portugal",2,0,
+Tech Park Brno,2,0,
+Remote - Arkansas,2,1,242250
+Us   West Coast,2,2,248625
+"Boston, MA (Remote)",2,2,231615
+Middle East,2,1,145000
+"Manhattan, NY",2,2,195250
+Alameda,2,2,171000
+"Graz, Austria",2,0,
+"All, MD",2,0,
+"Piteşti, Romania",2,0,
+"Bronshoj, Denmark",2,0,
+Remote - Denmark,2,0,
+"Durham, CA (Remote)",2,0,
+"Dalton, GA",2,1,74000
+"Cheyenne, WY",2,1,96000
+Belfast United Kingdom,2,0,
+Remote - Us Tx,2,2,239313
+"Bengaluru, India (Hybrid)",2,0,
+"St Petersburg, United States",2,0,
+"Leixlip, Ireland",2,0,
+"Biñan City, Philippines",2,0,
+"Monterrey, Mexico",2,0,
+Remote - Utah,2,0,
+Remote - South Carolina,2,0,
+Indianapolis,2,0,
+"Cincinnati, OH",2,2,107350
+"Wise, VA",2,2,113480
 Lehi,2,2,137068
-"Saint Charles, MO",2,2,120000
+"Vandenberg, CA",2,2,107500
 "Kent, WA",2,2,235571
-"Pleasanton, GA",2,2,226550
-"Denver Metropolitan Area, CO",2,2,101250
-"Cincinnati, OH",2,2,186635
+"Update Location, United States",2,2,167850
+"Johannesburg, South Africa",2,0,
+"Sparks, NV",2,1,117636
+"Huntingdon, United Kingdom",2,0,
+Aveiro,2,0,
+"Houston, TX (Remote)",2,1,270000
 "Wilson, NC",2,0,
-"Remote - Madrid, Spain",2,0,
-"Béthune, France",2,0,
-"Remote - Queensland, Australia",2,0,
-"Haarlem, Netherlands",2,0,
-"Gießen, Germany",2,0,
-Blr1,2,0,
-Ashburn,2,2,186275
-Miaoli,2,0,
-"Tongluo, Taiwan",2,0,
-"Tonglu, China",2,0,
-"Birmingham, AL",2,2,145775
-"Brussels, Belgium",2,1,211330
+South America,2,0,
+"High Point, NC",2,2,95325
 "All, OK",2,0,
 "All, UT",2,0,
-Remote - New Jersey,2,1,213750
-"Belcamp, MD",2,2,126800
-Hawaii,2,2,144400
-"Cleveland, OH",2,2,124750
-"Montgomery, AL",2,2,126800
-"King of Prussia, PA",2,2,134250
-"Campbell, CA",2,0,
-Remote - Utah,2,0,
-"Wrocław, Poland",2,1,80000
-Kronberg,2,0,
-"Mequon, WI",2,2,149200
+"Reston, Israel",2,2,128314
+"Lehi, UT",2,2,119000
+Hun02-01-Budapest-Vaci Greens C,2,0,
+"Burlington, MA (Remote)",2,2,100000
+"Casa Grande, AZ",2,0,
 Usa Md,2,1,98550
 Sparks,2,1,98550
 7 Loveton Circle,2,1,98550
-"Gdansk, Poland",2,0,
-Usa Va Langley Afb,2,2,95919
-Usa Ma Bedford,2,2,111804
-"Oakville, Ontario, Canada",2,1,160067
-Remote - Malaysia,2,1,190781
-"Casa Grande, AZ",2,0,
-"Scottsdale, IA",2,2,187750
-Des Moines,2,2,187750
-Usca,2,1,260993
-Remote - Indiana,2,2,218100
-"Biñan City, Philippines",2,0,
-"Mahwah, NJ",2,2,180750
-"Santiago, Chile",2,0,
-"Miskolc, Hungary",2,0,
-"Batu Kawan, Malaysia",2,0,
-"Cacia, Portugal",2,0,
-Usa Canada,2,2,178175
-Bochum,2,0,
-"San Ramon, CA",2,2,170000
-Virtual,2,1,175000
-"Greater Seattle Area, AL",2,2,170679
-Eu,2,0,
-"Marietta, GA",2,0,
-Headquarters- Maryland,2,2,169333
-"Remote - São Paulo, Brazil",2,0,
-"Afton, TX",2,1,74000
-"Boston, MA (Remote)",2,2,231615
-Santa Clara Colocation,2,1,250000
-Any Spacex Site,2,2,70720
-Middle East,2,1,145000
-"Dubai, Saudi Arabia",2,0,
-"Bedford, MA",2,2,200294
-"Rockville, MD",2,2,151475
-"Jupiter-Adr, United States",2,0,
-Tech Park Brno,2,0,
-Worldwide,2,0,
+"Tonglu, China",2,0,
+Blank,2,2,268576
+"Afton, TX",2,1,85000
+"Aarhus, Denmark",2,0,
 "Morris Plains, NJ",2,1,211981
-"Sibiu, Romania",2,0,
+Usa Va Langley Afb,2,2,95919
+"Middletown, United States",2,0,
+"Charleston, SC",2,2,121225
+"Office, Japan",2,0,
+"Chatsworth, CA",2,2,211250
+"Charlottesville, VA",2,2,120225
+"Pleasanton, GA",2,2,226550
+South Korea,2,0,
+Kronberg,2,0,
+Remote - Us: All Locations,2,2,280250
+Chile,2,1,232750
+"Rio De Janeiro, Brazil",2,1,71500
+Remote - And,2,0,
+Or London Right To Work In Uk,2,0,
+Eu Required,2,0,
+"Kitsap, WA",2,2,153750
 Intl Tech Park,2,0,
-"Home, United States (Remote)",2,2,180000
-"Gothenburg, Sweden",2,0,
-Mount Laurel,2,2,151358
-"Kulim, Malaysia",2,0,
-"Kochi, India",2,0,
-"Târgu Mureş, Romania",2,0,
+"Wood Dale, IL",2,0,
 Kaunas,2,0,
-Remote - Indonesia,2,1,195443
+Usa Canada,2,2,178175
+Djibouti,2,2,128300
+"Scoresby, Australia",2,0,
+"Hybrid - Orlando, FL",2,2,200000
+Home-United States,2,0,
+Usa Ny Albany,2,2,170000
+"Bosnia, Romania",2,0,
+"Moldova, Portugal",2,0,
+"Montenegro, Lithuania",2,0,
+Slovakia,2,0,
+"Gießen, Germany",2,0,
+"Denver Metropolitan Area, CO",2,2,101250
+Virtual,2,1,175000
+"Rockville, MD",2,2,151475
+Blr1,2,0,
+"Headquarters- Maryland, United States",2,2,135583
+"Remote - Madrid, Spain",2,0,
+"Atlanta, GA (Remote)",2,2,205938
+Satellite Beach,2,2,175000
+"Saint Charles, MO",2,2,120000
+"Letterkenny, Ireland",2,0,
+"Sandusky, OH",2,1,85000
+Usa Md Germantown,2,2,176221
+"Herzliya, Israel",2,0,
+"Birmingham, AL",2,2,145775
+"Chester, VA",2,1,96000
+"College Station, TX",2,1,141250
+"Montgomery, AL",2,2,126800
+Hawaii,2,2,144400
+"Kulim, Malaysia",2,0,
+Ashburn,2,2,186275
 Mso,2,0,
-"Remote - Multiple Locations, United States, Canada",2,2,164630
-"Remote - Amsterdam, Israel",2,0,
-"Sandusky, OH",2,1,75000
-Remote - Eu,2,0,
-Ann Arbor,2,2,158000
+"Santiago, Chile",2,0,
+"Brownsville, TX",2,0,
+Chn,2,0,
+Mount Laurel,2,2,151358
+"Campbell, CA",2,0,
+Skopje,2,0,
+Usa Ma Bedford,2,2,111804
+"Dalian, China",2,0,
+Remote - Tennessee,2,1,159908
+"Cottonwood Heights, Canada",2,2,226200
+"Abstatt, Germany",2,0,
+"Ludwigsburg, Germany",2,0,
+"King George, VA",2,2,106150
 "Camp Springs, MD",2,2,140525
 2223 Chester House Farnborough Aerospace Centre Farnborough Uk,2,1,151475
-"Indianapolis, CA",2,2,183015
-Home-United States,2,0,
-"Kiryat Ono, Israel",2,0,
-"Schwieberdingen, Germany",2,0,
-"Franklin, LA",2,0,
-"Remote - Mexico City, Mexico",2,0,
-Chn,2,0,
-"Valencia, Spain",2,0,
-Seattle Metro,2,2,223275
+"Hsinchu, Taiwan",2,0,
+"Jupiter-Adr, United States",2,0,
+"BangPa-in, Thailand",2,0,
+"Bedford, MA",2,2,200294
+"Mequon, WI",2,2,149200
+"Ypsilanti, MI",2,2,143100
+"King of Prussia, PA",2,2,134250
 1J5 Washington Dc Bolling Afb,2,2,137075
-"Córdoba, Argentina",2,0,
-"Rosario, Argentina",2,0,
-Djibouti,2,2,128300
-"High Point, NC",2,2,95325
-Usa Va Arlington,2,2,157836
-"Plymouth, MI",2,0,
-"King George, VA",2,2,106150
-Usa Va Virginia Beach,2,2,119148
-"Reykjavík, Iceland",2,0,
-Albuquerque,2,1,129820
-"Fort Washington, MD",2,2,149325
-Usa Md Germantown,2,2,176221
-"Middletown, United States",2,0,
-"Marina Del Rey, CA",2,2,232500
-Milan,2,0,
-"Iad, United States",2,2,70452
-"Saline, MI",2,0,
-"Poznan, Poland",2,0,
-"Reston, Israel",2,2,128314
-Usa Hi Fort Shafter,2,2,101500
-Usa Ny Albany,2,2,170000
-"BOURNEMOUTH, United Kingdom",2,0,
-Prc,2,0,
-"NAVI MUMBAI, India",2,0,
-Home,2,1,91000
-Remote - US East,2,1,220000
-"Coral Springs, FL",2,1,111800
-Remote - Tennessee,2,1,159908
-"Berlin, Israel",2,0,
-Delaware,2,1,213750
-"All, DC",2,0,
-Folsom,2,2,198593
-Futuresite-Germany,2,1,159563
-North Dakota,2,1,195443
-West Virginia,2,2,203386
-Us California,2,2,188750
+"Pecan Island, LA",2,0,
 "Ply~ Clittaford Rd Southway ~ Bldg C, United Kingdom",2,0,
-Usa Ca Livermore,2,2,168447
-"Fulton, United States",2,0,
-Kuwait City,2,0,
-"Beijing Shi, China",2,0,
-"Virginia Beach, VA",2,2,130000
-"New York, United Kingdom",2,1,187500
-"Hybrid - Orlando, FL",2,2,200000
-"Johannesburg, South Africa",2,0,
-"Longueuil-J, Canada",2,0,
-"Zagreb, Croatia",2,0,
-Evendale,2,1,112500
-"Los Angeles, CA (Remote)",2,2,173050
-"Wilmington, DE",2,0,
-"Lehi, UT",2,2,119000
-"Cracow, Poland",2,1,80000
-Almaty,2,0,
 "Henderson, Australia",2,0,
+"Belcamp, MD",2,2,126800
+Usa Va Virginia Beach,2,2,119148
+Albuquerque,2,1,129820
+"Coral Springs, FL",2,1,111800
+Remote - Bulgaria,2,0,
+Singapore Singapore,2,0,
+"Irving, TX",2,1,147500
+"Saline, MI",2,0,
+"Iad, United States",2,2,70452
+"Reutlingen, Germany",2,0,
+Prague It Riverview,2,0,
+Wyoming,2,2,223971
+"Fulton, United States",2,0,
+Any Spacex Site,2,2,70720
+"Overland Park, KS",2,2,148293
+West Virginia,2,2,203386
+Usa Hi Fort Shafter,2,2,101500
+Worldwide,2,0,
+Pennington,2,2,151250
+"Within Canada, United States",2,2,198100
+"Batu Kawan, Malaysia",2,0,
+Miaoli,2,0,
+"Tongluo, Taiwan",2,0,
+"Reykjavík, Iceland",2,0,
+"Indianapolis, CA",2,2,183015
+Folsom,2,2,198593
+"All, DC",2,0,
+"Kochi, India",2,0,
+"Remote - Multiple Locations, United States, Canada",2,2,164630
+"Taoyuan, Taiwan",2,0,
+"Longueuil-J, Canada",2,0,
+Evendale,2,1,112500
+"Beijing Shi, China",2,0,
+Anz Region,2,0,
+Kuwait City,2,0,
+Remote - Eu,2,0,
+Ann Arbor,2,2,158000
+"BOURNEMOUTH, United Kingdom",2,0,
+"Valencia, Spain",2,0,
+"Virginia Beach, VA",2,2,130000
 "Belfast, United Kingdom (Remote)",2,0,
-"Maklár, Hungary",2,0,
-"Burlingame, CA",2,2,195000
-European Union,2,2,145000
-NAMER,2,2,217700
-"Jinan, China",2,0,
 New South Wales,2,0,
-United States > Santa Clara : Building B,1,1,196000
-United States > Minneapolis : 800 Nicollet Mall,1,1,196000
-"Tinker-Afb-Cust, United States",1,0,
-Multiple U.S. Data Center Locations,1,1,75000
-"Middle River, MD",1,1,92700
-"Jalisco, Mexico",1,0,
-"Springfield, OH",1,1,137500
-Svk:Bl:Bratislava,1,0,
-Einsteinova 24,1,0,
-Adm:24 Einsteinova,1,0,
-"Lompoc, CA",1,1,128300
-"Indianapolis, India",1,0,
-Fairfax County,1,1,152650
-"Beaumont, TX",1,1,101300
-"Lisle, IL",1,1,139950
+"Perth, WA",1,0,
+Eastern U.S,1,1,99500
+"Cologne, Germany",1,1,147100
+"Taichung City, Taiwan",1,0,
+"Staines, United Kingdom",1,0,
+Fins Only-Australia,1,1,157250
+Remote - Thailand,1,0,
+"São Paulo, Brazil (Remote)",1,0,
+"Suntec City, Singapore",1,1,160500
 0Iw Fort Meade Md,1,1,193300
-"Remote - Stretford, United Kingdom",1,0,
+"Rohnert Park, CA",1,1,178500
+"San Mateo, CA (Remote)",1,0,
+Bel Mons,1,1,180000
+Supreme Hq Allied Powers Eu Apc155,1,1,180000
+Remote - Usa Md Germantown,1,1,108597
+Usa Nm Los Alamos,1,1,108597
 "Remote - USA CT, CT",1,0,
 "Remote - Any State, IL",1,1,116650
-"Cheyenne, WY",1,0,
-"Oxnard, CA",1,1,142450
-UAE,1,1,235000
-Remote - Taiwan,1,1,210000
-"Aberdeen, MD",1,1,140150
+Usa Fl Tyndall Afb,1,1,80000
+"Cairo, Egypt",1,0,
+"Lecce, Italy (Remote)",1,0,
+"Harlow, United Kingdom",1,0,
+"Wilayah Persekutuan Kuala Lumpur, Malaysia",1,0,
+"Anchorage, AK",1,1,181500
 "All, CA",1,0,
-King Abdullah Economic City,1,0,
-Chandler,1,0,
+Sylmar,1,1,171000
+"Huntington Beach, CA",1,1,172000
+"Jakarta, Indonesia",1,0,
+"Cyberjaya, Malaysia",1,0,
 "Bolzano Vicentino, Italy",1,0,
+"Lompoc, CA",1,1,128300
 "All, MI",1,0,
 "Paris, Germany",1,0,
 "London, Germany",1,0,
-"Ogden, UT",1,1,67525
-"Warrenton, VA",1,1,156250
-"Rosslyn, VA",1,1,136350
-"Quantico, VA",1,1,113700
-Usa Hi Hickam Afb,1,1,143000
-"Greenbelt, MD",1,1,101500
-Usa Va Manassas,1,1,165672
-"Amsterdam, Israel",1,0,
-Innsbruck,1,0,
-"All, NC",1,0,
-"All, TX",1,0,
-"Central Singapore, Singapore",1,0,
-Ariana,1,0,
-"All, MS",1,0,
-Deu Kaiserslautern,1,1,136797
-Kapaun Air Station Apc336,1,1,136797
-"Jakarta, Indonesia",1,0,
-"Cyberjaya, Malaysia",1,0,
-Usa Md Fort Meade,1,1,130000
-Sea,1,0,
-Cottonwood Heights,1,1,269700
-"Barstow, TX",1,0,
-Remote - Usa Va Springfield,1,1,150000
-"Reutlingen, Germany",1,0,
-"USA-San Ramon, CA",1,1,150000
-"Tranås, Sweden",1,0,
-Remote - Costa Rica,1,0,
-"Kirtland AFB, NM",1,1,162000
-Remote - Finland,1,0,
-"National Harbor, MD",1,1,193300
-Remote - West Coast Us,1,1,195000
-Basildon,1,0,
-"Dahlgren, VA",1,1,100000
-"Hybrid - Burlington, MA",1,1,185000
-"Pascagoula, United States",1,0,
-"Hybrid - New York, NY",1,1,124800
-"Galveston, TX",1,0,
-Anh Linthicum Md,1,1,193300
-"Los Gatos, CA",1,1,146300
-Zzd Class Low Risk Dba Foreign Travel,1,1,128300
-Oceania,1,0,
-"New Lebanon, IN",1,1,170000
-"Remote - Chennai, India",1,0,
-"Nairobi, South Africa",1,0,
-Remote - Czech Republic,1,0,
-"Arnold, MO",1,1,96500
+"Foothill Ranch, CA",1,1,115000
 "Quonset, RI",1,1,222000
-"Toronto, Ontario, Canada (Remote)",1,0,
-"Kyiv, Ukraine",1,0,
-Chișinău,1,0,
-Albania,1,0,
-"Saint-Rémy-lès-Chevreuse, France",1,0,
-"Montenegro, Sweden",1,0,
-Estonia,1,0,
-Latvia,1,0,
-Slovenia,1,0,
-Belgium,1,0,
-"Shalimar, FL",1,0,
-"Durham, MI (Remote)",1,0,
-"Istanbul, Turkey",1,0,
-"Fairmont, WV",1,1,140800
-"Chennai, Ireland",1,0,
-Remote - Nationwide,1,1,153550
-Philippines,1,0,
-"Durham, CA",1,0,
-"Rhodes, Australia",1,0,
-"Sofia, Bulgaria (Remote)",1,0,
-"Hartford, United States (Remote)",1,1,201400
-Canadian Head,1,1,105313
-"Pittsford, NY",1,0,
-Albany,1,1,236350
-"Bursa, Turkey",1,0,
-Dlf Cybercity 12B,1,0,
-London Local,1,0,
-"Łódź, Poland",1,0,
-"Warsaw, France (Remote)",1,0,
-"Katowice, Poland",1,0,
-Update Location,1,1,148750
-Remote - Hungary,1,0,
-"Royse City, TX",1,1,76960
-"Detroit, Canada",1,1,194000
-"Berlin, France (Remote)",1,0,
-"Kennedy Space Center, FL",1,1,108000
-India > Mumbai : Mumbai Development Center,1,0,
-Epd,1,0,
-"DEBRECEN, Hungary",1,0,
-"Atlanta, Ireland",1,0,
-"Shannon, Ireland",1,1,104000
-"Kenilworth, NJ",1,1,134500
-Bohemia,1,0,
-"Honduras, Peru",1,1,51000
-"Sa111 ~ 1-11 Technology Dr ~ Bldg 111, Australia",1,0,
-"Nellis AFB, NV",1,1,156250
-"Edwards AFB, CA",1,1,156250
-"Remote - Location, Poland",1,0,
-Pol Warsaw,1,0,
-"Warsaw, Poland (Remote)",1,0,
-"Remote - Paris, France",1,0,
-"Harlow, United Kingdom",1,0,
-"Santa Monica, CA",1,1,364100
-"Taipei City, Taiwan",1,0,
-"Richardson, TX",1,1,202000
-Usa:Ga:Atlanta,1,1,189350
-1057 Lenox Park Blvd Ne,1,1,189350
-Adm:1057 Lenox Park Blvd Ne,1,1,189350
-Usa:Tx:Dallas,1,1,208250
-Three At,1,1,208250
-T Plaza 308 S Akard St,1,1,208250
-Co:308 S Akard St,1,1,208250
-"Tallahassee, FL",1,1,96250
-Remote - Slovenia,1,0,
-"Tainan, Taiwan",1,0,
-"Concord, Ontario, Canada",1,0,
-Taiwan,1,0,
-"Mäntsälä, Finland",1,0,
-"Independence, MO",1,1,165550
-"Remote - Dallas, TX",1,1,230100
-"Crane, IN",1,1,137400
-"Dusseldorf, Germany",1,0,
-"Luxembourg City, Luxembourg",1,0,
-Remote - Ukraine,1,0,
-"Alice Springs, Australia",1,0,
-"Leominster, United Kingdom",1,1,151475
-"Keyport, WA",1,1,151475
-"Concord, MA",1,1,122275
-"2848 Melbourne VIC Australia Home, Australia",1,0,
-"King Of Prussia, PA",1,1,81213
-"Doral, FL",1,1,162000
-"Camp Smith, HI",1,1,146950
-Blr Sez 1 3Rd,1,0,
-7Th Floor,1,0,
-Pune Sez 2 9Th,1,0,
-10Th Floor,1,0,
-"Stp, Hong Kong",1,0,
-Remote - Arkansas,1,0,
-Remote - New Mexico,1,0,
-"Sacramento, CA",1,1,189588
-Ballarat,1,0,
-"Kolkata, India",1,0,
-Mississauga,1,1,94450
-"Hawthorn, Australia",1,0,
-India Bengaluru,1,0,
-"Remote - Any State, VA",1,1,127250
-"Burnaby, British Columbia, Canada",1,0,
-"West Jordan, UT",1,0,
-"Schweinfurt, Germany",1,0,
-Be'Er Sheva,1,0,
-"Bourke Street, Australia",1,0,
-"Office, Singapore",1,0,
-"Manitoba, Canada",1,1,195000
-"Cologne, Germany",1,0,
-"Remote - Vancouver, British Columbia, Canada",1,0,
-"Lodz, Poland",1,0,
-Usa Nm Albuquerque,1,1,99357
-Usa Mi Selfridge,1,1,99357
-"Galway, Ireland",1,0,
-Remote - Rhode Island,1,1,152955
-Work At Home-Ohio,1,1,152955
-"Hyderbad, India",1,0,
-Fins Only-Australia,1,1,157250
-"Lecce, Italy (Remote)",1,0,
-"San Jose, CA (Remote)",1,1,291500
+"Burnaby, Canada",1,1,226750
+"Los Gatos, CA",1,1,146300
 "Remote - NW, Australia",1,0,
 "QL, Australia",1,0,
 "AC, Australia",1,0,
 "VC, Australia",1,0,
 "NT, Australia",1,0,
 Ts,1,0,
-"Foothill Ranch, CA",1,1,115000
-"Anchorage, AK",1,1,209500
-"Goleta, CA",1,1,222500
-"Victorville, CA",1,1,193000
-"Western Australia, Australia",1,0,
-South Korea,1,0,
-Remote - Vermont,1,1,250000
-"Madison, WI (Remote)",1,1,250000
-Usa Va Suffolk,1,1,76729
-Cents,1,1,166055
-Grande,1,0,
-Jacksonville Florida United States,1,1,142300
-Nc-Charlotte Ballantyne,1,1,142300
-"Melbourne, Singapore",1,0,
-"Cork, Ireland (Hybrid)",1,1,175000
-Field-Ca Bay,1,1,324000
-"Vénissieux, France",1,0,
-"Bietigheim-Bissingen, Germany",1,0,
-"Detroit, MI (Remote)",1,1,200000
-"An Phuoc Commune, Vietnam",1,0,
-"Cottonwood Heights, Canada",1,1,269700
-"Cambridge-Bbn, United States",1,0,
-50 Moulton St ~ Moulton B5,1,0,
-"Curitiba, Brazil",1,0,
-Bessé-Sur-Braye,1,0,
-Borlänge,1,0,
-"European Union, Serbia",1,0,
-Remote - West Coast,1,1,279000
-"União das freguesias de Cardielos e Serreleis, Portugal",1,0,
-"MSO, Austria (Remote)",1,0,
-Prague Five,1,0,
-"São Paulo, Brazil (Remote)",1,0,
-Pilsen,1,0,
-Ciudad De Mexico Distrito Federal Mexico,1,0,
-"USA.VA.Reston, GA",1,1,199500
-"Boulder, CA",1,1,199500
-"East Hartford-Rtrc L, United States",1,0,
-50 Moulton St ~ Moulton B2,1,0,
-Remote - Usa East Coast,1,1,100000
-"Remote - Prague, Czech Republic",1,0,
-Memphis,1,1,118000
-Wenatchee Data Center,1,1,76960
-"Moldova, Ukraine",1,0,
-Remote - Usa West Coast,1,1,135000
-"San Mateo, CA (Remote)",1,0,
-Marietta,1,0,
-"Muskogee, OK",1,1,85000
-"Pecan Island, LA",1,0,
-"Melville, FL",1,1,85290
-Doral,1,1,85290
-"Remote - Costa Mesa, CA",1,1,213000
-Wenatchee,1,1,118000
-"Remote - Portgual, Netherlands",1,0,
+Navi Mumbai,1,0,
+"San Franciso, CA",1,1,139325
+"Victorville, CA",1,1,213000
+"All, NC",1,0,
+"All, TX",1,0,
+Chandler,1,0,
+"Central Singapore, Singapore",1,0,
+"Yokohama-shi, Japan",1,0,
 "Glasgow, United Kingdom",1,1,81213
-Remote - East,1,1,130000
-Chile,1,0,
-"Pelham-Pe, United States",1,0,
-"Unites States, Canada (Remote)",1,0,
-"Querétaro, Mexico",1,0,
-"Farmington, United States",1,0,
-"Richardson, United States",1,0,
-"White Sands-Lc, United States",1,0,
-"Singapore-Suntec Tower, Singapore",1,0,
+Alpharetta,1,1,118000
+Ariana,1,0,
+"All, MS",1,0,
+Multiple U.S. Data Center Locations,1,1,75000
+Blr2,1,0,
+"Muskogee, OK",1,1,85000
+"Goleta, CA",1,1,222500
+"USA-San Ramon, CA",1,1,150000
+Panamá,1,0,
+"Kirtland AFB, NM",1,1,162000
+Taiwan,1,0,
+"Mäntsälä, Finland",1,0,
+Louisville,1,0,
+"Moldova, Poland",1,0,
+Basildon,1,0,
+"telengana, India",1,0,
+New Zealand,1,0,
+"Dahlgren, VA",1,1,100000
+"Kalamazoo, MI",1,1,180750
+"Tinton Falls, NJ",1,1,88000
 "Dublin, Ireland (Remote)",1,0,
 "MSO, Portugal (Remote)",1,0,
 B,1,0,
 "Cork, Czech Republic (Remote)",1,0,
 Waterford City,1,0,
-"Bloomfield, CT",1,0,
-Sylmar,1,1,171000
-Abbott Park,1,1,224000
-"Lancaster, TX",1,0,
-"Chandler, AZ",1,1,205500
-"All, VA",1,0,
-"RAF Lossiemouth, United Kingdom",1,1,150000
-"San Francisco, United States",1,1,252500
-New Zealand,1,0,
-Remote - South Dakota,1,0,
-"Courbevoie, France (Remote)",1,0,
-"Scottsdale, AZ",1,1,233700
-Usa:Nj:Middletown,1,1,225300
-S Laurel Ave,1,1,225300
-Bldg A:200 S Laurel Ave Bldg A,1,1,225300
-"Burnaby, Canada",1,1,225250
-Ind:Ka:Bengaluru,1,0,
-Innovator Building,1,0,
-Adm: Intl Tech Park,1,0,
-"County Cork, Ireland",1,0,
-"Bucharest, Romania (Hybrid)",1,0,
-"Titusville, NJ",1,1,190750
-"Houston, TX (Remote)",1,0,
-"B, Czech Republic (Remote)",1,0,
-Englewood,1,1,136639
-"Cambridge, Ontario, Canada",1,0,
-Remote - Us Il,1,1,280450
-"Craiova, Romania",1,0,
-United States > Madison : 5505 Endeavor Ln,1,1,92000
-Remote - Us Va,1,1,172860
-Canada Dnu,1,1,223380
-"Doha, Qatar",1,0,
-Remote - Us Oh,1,1,223690
-"Piteşti, Romania",1,0,
-Mercor,1,1,312500
-Alpharetta,1,1,118000
-"Hybrid - Atlanta, GA",1,0,
-"Canandaigua, NY",1,1,130000
-Clearwater,1,0,
-"Windsor, CO",1,0,
-"Lancaster, PA",1,0,
-"Brownsville, TX",1,0,
-"Elk Grove Village, IL",1,0,
-"Spartanburg, SC",1,0,
-Tashkent,1,0,
+Remote - Louisiana,1,1,242250
+Remote - Oklahoma,1,1,242250
+"Ogden, UT",1,1,67525
+"Sydney, Singapore",1,1,257230
+"Arnold, MO",1,1,96500
+Rahway,1,1,183250
+"Remote - Any State, VA",1,1,127250
+"Farmington Hills, MI",1,0,
+"Boise, CA",1,1,252000
+"Bengaluru, IN",1,0,
+"Jalisco, Mexico",1,0,
+Remote - Us Md,1,1,172860
+"Remote - Stretford, United Kingdom",1,0,
+"San Fransisco, CA",1,1,241000
+"Medellin, Colombia",1,0,
+Remote - Slovenia,1,0,
+"Remote - Dallas, TX",1,1,230100
+Sf Bay Area,1,1,183885
+Svk:Bl:Bratislava,1,0,
+Einsteinova 24,1,0,
+Adm:24 Einsteinova,1,0,
+"Hong Kong Sar, Hong Kong",1,0,
+"Cebu, Philippines",1,0,
+Deu Kaiserslautern,1,1,136797
+Kapaun Air Station Apc336,1,1,136797
+"Pune, India (Remote)",1,0,
+"Suceava, Romania",1,0,
+"Montevideo, Uruguay",1,0,
+"Medellín, Colombia",1,0,
+"Córdoba, Argentina",1,0,
+"Rosario, Argentina",1,0,
+"Clarksville, VA",1,1,85000
+London United Kingdom,1,0,
 New York City Metro,1,1,211330
-"Irvine, GA",1,1,154700
+India > Mumbai : Bkc Building,1,0,
+Uk2,1,0,
+Sea,1,0,
+Strava London,1,1,240000
+"Flexible, Spain",1,0,
+"Singapore-Suntec Tower, Singapore",1,0,
+"Detroit, MI (Remote)",1,1,200000
+Remote - Czech Republic,1,0,
+Usca,1,1,260993
+Anh Linthicum Md,1,1,193300
+Remote - South Dakota,1,0,
+Dlf Cybercity 12B,1,0,
+"Hybrid - New York, NY",1,1,124800
+"Beaumont, TX",1,1,101300
+"Shanghai, China (Remote)",1,0,
+Zzd Class Low Risk Dba Foreign Travel,1,1,128300
+"Oak Harbor, WA",1,1,117636
+Wa_Wo1,1,1,117636
+Liberty Lake,1,1,52000
+Cebu City,1,0,
+"Galveston, TX",1,0,
+"Hybrid - Hyderabad, India",1,0,
+"Katowice, Poland",1,0,
+Remote - Hungary,1,0,
+"Nanjing, China",1,0,
+"An Phuoc Commune, Vietnam",1,0,
+"Manitoba, Canada",1,1,195000
+"Tel Aviv, Israel (Hybrid)",1,0,
+King Abdullah Economic City,1,0,
+Remote - Usa East Coast,1,1,100000
+"Barstow, TX",1,0,
+Remote - Nevada,1,1,396000
+"Rhodes, Australia",1,0,
+"Karachi, Pakistan",1,0,
+"National Harbor, MD",1,1,193300
+United States > Santa Clara : Building B,1,1,196000
+United States > Minneapolis : 800 Nicollet Mall,1,1,196000
+Western Us,1,1,425000
+"Durham, MI (Remote)",1,0,
+"Shalimar, FL",1,0,
+"Ankara, Turkey",1,0,
+"Nagoya, Japan (Hybrid)",1,0,
+"Osaka, Japan (Hybrid)",1,0,
+"Tokyo, Japan (Hybrid)",1,0,
+"Edwards AFB, CA",1,1,140800
+"Concord, Ontario, Canada",1,0,
+New York Privy,1,0,
+"North West, Singapore",1,1,148000
+"Alice Springs, Australia",1,0,
+"Crane, IN",1,1,137400
+Remote - New Mexico,1,0,
+"Aberdeen, MD",1,1,140150
+"Luxembourg City, Luxembourg",1,0,
+"Fort Washington, MD",1,1,138100
+Remote - Us Central,1,1,118170
+"Cork, Ireland (Hybrid)",1,1,175000
+"Santa Monica, CA",1,1,364100
+Indonesia,1,0,
+Update Location,1,1,148750
+Remote - Ind,1,0,
+"Amsterdam, NH",1,0,
+Usa:Ga:Alpharetta,1,1,208250
+300 North Point Pkwy,1,1,208250
+"Dat owned :300 North Point Pkwy, TX",1,1,208250
+"Hoboken, NJ",1,0,
+Remote - Taiwan,1,1,210000
+Canada Dnu,1,1,223380
+Remote - Rhode Island,1,1,152955
+Work At Home-Ohio,1,1,152955
+India Bengaluru,1,0,
+"PETACH TIKVA, Israel",1,0,
+Remote - Nationwide,1,1,153550
+"Unites States, Canada (Remote)",1,0,
+"Bloomfield, CT",1,0,
+Remote - West Coast Us,1,1,212500
+"Fairmont, WV",1,1,140800
+Fin03-01-Helsinki-Kuortaneenkatu 2,1,0,
+Remote - Us   East Coast,1,1,255000
+"Reston, VA (Hybrid)",1,1,171000
+Tukwila,1,1,67600
+Abbott Park,1,1,224000
+"Lisle, IL",1,1,139950
+"Osaka, Japan",1,0,
+"Lima, Peru",1,1,232750
+"Office, Singapore",1,0,
+Grande,1,0,
+Remote - In The United Kingdom,1,0,
+Field-Ca Bay,1,1,324000
+"Tlajomulco de Zúñiga, Mexico",1,0,
+Fairfax County,1,1,152650
+"Vancouver, British Columbia, Canada (Remote)",1,0,
+"MSO, Austria (Remote)",1,0,
+"Poznan, Poland",1,0,
+"Hanscom AFB, MA",1,1,156250
+Oceania,1,0,
+Be'Er Sheva,1,0,
+"Draper, UT",1,1,75000
+"Galway, Ireland",1,0,
+"Remote - Location, Poland",1,0,
+Pol Warsaw,1,0,
+"Warsaw, Poland (Remote)",1,0,
+Wenatchee,1,1,118000
+India > Mumbai : Mumbai Development Center,1,0,
+Epd,1,0,
+Otto-Ostrowski-Straße 7,1,0,
+"Amphoe Si Maha Phot, Thailand",1,0,
+"Kyiv, Ukraine",1,0,
+Chișinău,1,0,
+"Home, United States (Remote)",1,1,181980
+"Southwest, United States",1,1,213750
+Virginia Region,1,1,175000
+"Sunnyvale, CA (Remote)",1,0,
+"Haarlem, Netherlands",1,0,
+Bohemia,1,0,
+"Taipei City, Taiwan",1,0,
+"Yokohama, Japan",1,0,
+"Melville, FL",1,1,85290
+Doral,1,1,85290
 Usa:Tx:Plano,1,1,160100
 W Plano Pkwy,1,1,160100
 Adm:3400 W Plano Pkwy,1,1,160100
-"Nairobi, Kenya",1,0,
-Apac Timezones,1,0,
+Remote - Vermont,1,1,250000
+"Madison, WI (Remote)",1,1,250000
+"Atlanta, Ireland",1,0,
+"USA.VA.Reston, GA",1,1,199500
+"Boulder, CA",1,1,199500
+"Central, United States (Remote)",1,0,
+Eastern Time Zone,1,0,
+"Miami, FL (Remote)",1,1,251000
+"Warsaw, France (Remote)",1,0,
+"Remote - Paris, France",1,0,
+"Nashville, TN (Remote)",1,1,250000
+Yerevan,1,0,
+"Cambridge, Ontario, Canada",1,0,
+"Lenexa, KS",1,0,
+London Local,1,0,
+"Marble, NC",1,1,85000
+Usa:Nj:Middletown,1,1,225300
+S Laurel Ave,1,1,225300
+Bldg A:200 S Laurel Ave Bldg A,1,1,225300
+Usa:Tx:Dallas,1,1,208250
+Three At,1,1,208250
+T Plaza 308 S Akard St,1,1,208250
+Co:308 S Akard St,1,1,208250
+"União das freguesias de Cardielos e Serreleis, Portugal",1,0,
+"Stp, Hong Kong",1,0,
+Usa:Ga:Atlanta,1,1,189350
+1057 Lenox Park Blvd Ne,1,1,189350
+Adm:1057 Lenox Park Blvd Ne,1,1,189350
+"All, VA",1,0,
+Ind:Ka:Bengaluru,1,0,
+Innovator Building,1,0,
+Adm: Intl Tech Park,1,0,
+"Kennedy Space Center, FL",1,1,108000
+"Sofia, Belgium",1,0,
 Home-United Kingdom,1,0,
-"Uk Locations, United States",1,0,
-"El Dorado Hills, CA",1,0,
-Liberty Mutual,1,1,126950
-"Reno, NV",1,1,96000
-"Singapore City, Singapore",1,0,
+"Pascagoula, United States",1,0,
+"Sofia, Switzerland",1,0,
+"Owatonna, MN",1,1,103500
+"Independence, MO",1,1,165550
+"Remote - Baltimore, MD",1,1,195300
+"Cambridge-Bbn, United States",1,0,
+50 Moulton St ~ Moulton B5,1,0,
+"District 2, Vietnam",1,0,
+"Bluemont, VA",1,1,103113
+"Kenilworth, NJ",1,1,96000
+Allentown Pa,1,1,96000
+"Lowell, MA",1,1,96000
+"Lithia Springs, GA",1,1,96000
+Remote - Serbia,1,0,
+"Centennial, CO",1,1,96000
+"Mesa, AZ",1,1,96000
+"RAF Lossiemouth, United Kingdom",1,1,150000
+"Remote - Reston, VA",1,1,151475
+Remote - East,1,1,130000
+"Whitehall, OH",1,1,122275
+"Tokyo Prefecture, Japan",1,0,
+Remote - Us Il,1,1,280450
+"Lyneham, Australia",1,0,
+Usa Va Manassas,1,1,165672
+"Grande, Malaysia",1,0,
+Mini-Grande,1,0,
+"Doral, FL",1,1,162000
+"Cleveland, OH",1,1,162000
+United States > Madison : 5505 Endeavor Ln,1,1,92000
+Ciudad De Mexico Distrito Federal Mexico,1,0,
+"Greenbelt, MD",1,1,101500
+Remote - Us Oh,1,1,223690
+"Livingston, NJ (Remote)",1,1,212000
+Aurora,1,1,162000
+Rutherford New Jersey United States,1,1,177900
+"San Ramon, CA",1,1,160000
+"Windsor Locks-B, United States",1,0,
+"East Hartford-Etc, United States",1,0,
+"Athens, Greece",1,0,
+"Budapest, OR",1,0,
+Remote - UAE,1,0,
+Clearwater,1,0,
+Shanghai Tower A,1,0,
+"Cluj Local, Romania",1,0,
+"Quantico, VA",1,1,113700
+"2848 Melbourne VIC Australia Home, Australia",1,0,
+Canadian Head,1,1,105313
+19901 Germantown Rd Mdc121,1,1,143853
+"London Local, United Kingdom",1,0,
+"Westford, NC",1,0,
+"ZAPOPAN, Mexico",1,0,
+"Redstone Arsenal, AL",1,1,101500
+Bessé-Sur-Braye,1,0,
+Borlänge,1,0,
+Marietta,1,0,
+"Clarksburg, WV",1,1,97638
+Remote - West Coast,1,1,279000
+"Berlin, France (Remote)",1,0,
+"Durham, CA",1,0,
 Hun-Budapest 1,1,0,
-Shanghai Ctp,1,0,
-Multi Opco,1,0,
+"Mumbai, India (Remote)",1,0,
 "Barcelona, Italy",1,0,
 "DEU-Dusseldorf, Germany",1,0,
-Birmingham,1,0,
-Strava Denver,1,1,251500
-"Wiesbaden, Germany",1,1,227500
-"Quebec City, Quebec, Canada",1,0,
+Remote - International,1,0,
+Pilsen,1,0,
 "Aiea, HI",1,1,103113
-"Bluemont, VA",1,1,103113
-"Indianapolis, IL",1,1,124850
+Apac Timezones,1,0,
+"Remote - Australian Capital Territory, Australia",1,0,
+"Tinker-Afb-Cust, United States",1,0,
+Remote - Malaysia,1,0,
 "Sichuan, China",1,0,
 Xin Jin Qiao Road,1,0,
-Rahway,1,1,183250
-"Indianapolis, CO",1,1,170550
+Wenatchee Data Center,1,1,76960
+Usa Nm Albuquerque,1,1,99357
+Usa Mi Selfridge,1,1,99357
 "Englewood, CO",1,1,122275
-Atlanta Metro,1,1,215450
-"Whitehall, OH",1,1,122275
+"King Of Prussia, PA",1,1,81213
+Ballarat,1,0,
+"Saint-Rémy-lès-Chevreuse, France",1,0,
+Birmingham,1,0,
+"Frankfurt am Main, Germany",1,0,
+Roma,1,0,
+"Rome, Italy",1,0,
+Frisco,1,1,182700
+"Leominster, United Kingdom",1,1,151475
+"Keyport, WA",1,1,151475
 Redwood City,1,0,
+"Tranås, Sweden",1,0,
 Msic,1,1,139950
 "Frederick, MD",1,1,146300
-Fin03-01-Helsinki-Kuortaneenkatu 2,1,0,
-India > Mumbai : Bkc Building,1,0,
-"Remote - Reston, VA",1,1,151475
-"San Francisco, Australia",1,1,205000
-"Elk Grove Village, Israel",1,1,160000
-Aurora,1,1,162000
+"Concord, MA",1,1,122275
+"Royse City, TX",1,1,76960
+"White Sands-Lc, United States",1,0,
+Mississauga,1,1,94450
 "State College, United States",1,0,
-"Kalamazoo, MI",1,1,180750
-22001 Loudoun County Pkwy Vac106,1,1,108000
-14700 Lee Rd Vas100,1,1,180000
+Usa Md Fort Meade,1,1,130000
+"Remote - Portgual, Netherlands",1,0,
+Blr Sez 1 3Rd,1,0,
+7Th Floor,1,0,
+Pune Sez 2 9Th,1,0,
+10Th Floor,1,0,
+"Richardson, TX",1,1,202000
+Innsbruck,1,0,
+"Brussels, Belgium",1,0,
+"Dusseldorf, Germany",1,0,
+"Richardson, United States",1,0,
+Remote - United-States,1,1,95000
+"Hawthorn, Australia",1,0,
+"Perth, Australia",1,0,
+Shanghai Ctp,1,0,
+Multi Opco,1,0,
+"Oxnard, CA",1,1,142450
+"MAKATI, Philippines",1,0,
 United States > Madison : 1 Exact Lane,1,1,117000
-Remote - US Midwest,1,1,212500
-Customer Proprietary Vac037,1,1,165672
-Usa Va Vienna,1,1,165672
-"Bengaluru, India (Hybrid)",1,0,
-19901 Germantown Rd Mdc121,1,1,143853
-"Taguig, Philippines",1,0,
-"Berlin, Switzerland",1,1,192500
-Usa Ca El Segundo,1,1,125747
-"Granada, Spain",1,0,
-"Greater Noida, India",1,0,
+"Pelham-Pe, United States",1,0,
+Milwaukee,1,0,
+"Anthony, NM",1,0,
+"Salzgitter, Germany",1,0,
 "Doha, Qatar (Remote)",1,0,
-"Salamanca, Spain",1,0,
+"Harwood, ND",1,0,
 "Logan, UT",1,0,
-National Capital Region,1,0,
-"Redstone Arsenal, AL",1,1,101500
+"Thu Duc City, Vietnam",1,0,
+"B, Czech Republic (Remote)",1,0,
+Remote - Us Va,1,1,172860
 Milpitas,1,1,159329
 Addlestone,1,0,
 "Taguig City, Philippines",1,0,
 "Hsinchu City, Taiwan",1,0,
-"Oxford, United Kingdom",1,0,
-"Pune, India (Remote)",1,0,
-"European Union, Ukraine",1,0,
-Remote - In The United States,1,0,
-Canada East Coast,1,0,
-Et,1,0,
-"Reykjanesbaer, Iceland",1,0,
-"Grande, Malaysia",1,0,
-Mini-Grande,1,0,
-"Chaska, MN",1,1,56160
-"Mountain View, Netherlands",1,1,195000
-Remote - In The United Kingdom,1,0,
-"Work At Home-Arizona, Israel (Remote)",1,1,152955
-"Forest, United States",1,0,
-Milwaukee,1,0,
-Kenya One Africa Place,1,0,
-"Hashimoto, Japan",1,0,
-"Beaverton, OR",1,0,
-"Detroit Area, MI",1,1,140000
-"Thu Duc City, Vietnam",1,0,
-"Remote - North Macedonia, United Kingdom",1,0,
-Remote - Us Wa,1,1,172860
-"Paris, France (Remote)",1,0,
-"Huntington Beach, CA",1,1,172000
-565 Great Northern Way,1,1,135128
-"West Palm Beach, FL",1,0,
-Usa Hi Schofield Barracks,1,1,108000
-Usa Co Fort Carson,1,1,108000
-Usa Nc Durham,1,1,130000
-"Draper, UT",1,1,75000
-Usa Mo Arnold,1,1,90272
-Usa Fl Tyndall Afb,1,1,80000
-"Louisville, CO",1,1,113700
-"Cebu, Philippines",1,0,
-"Portage, MI",1,1,136800
-"San Antonio de Belen, Costa Rica",1,0,
-Rutherford New Jersey United States,1,1,177900
-London United Kingdom,1,0,
-124,1,0,
-Usa:Ga:Alpharetta,1,1,208250
-300 North Point Pkwy,1,1,208250
-"Dat owned :300 North Point Pkwy, TX",1,1,208250
-"CIUDAD DE MEXICO, Mexico",1,0,
-Uk-Cardiff,1,0,
-"PETACH TIKVA, Israel",1,0,
-"Wilayah Persekutuan Kuala Lumpur, Malaysia",1,0,
-New York New York United States,1,1,220900
-"Orlando, United States (Remote)",1,1,170000
-"Mercer Island, United States",1,0,
-"Dublin, Bulgaria",1,0,
-"Sofia, Poland",1,0,
-"London, Czech Republic",1,0,
-"Greater Seattle Area, CA",1,1,298596
-"Goleta-B, United States",1,0,
-"Annapolis Junction, United States",1,0,
-"Pr4 ~ Felicia Industrial Park, United States",1,0,
-St B4 ~ Bldg 4,1,0,
-Remote - Us Cst,1,1,220000
-"Oak Harbor, WA",1,1,117636
-Wa_Wo1,1,1,117636
-"Jacksonville, FL",1,0,
-"Boise, CA",1,1,252000
+"Scottsdale, AZ",1,1,233700
+Remote - Finland,1,0,
+"Anaheim, United States",1,0,
+"Bourke Street, Australia",1,0,
+"Hartford, United States (Remote)",1,1,201400
+14700 Lee Rd Vas100,1,1,180000
+Usa Va Suffolk,1,1,76729
+"Farmington, United States",1,0,
+"Courbevoie, France (Remote)",1,0,
 "Munich, France",1,0,
 Courbevoie,1,0,
 "Cambridge, United Kingdom (Remote)",1,0,
+"Warner Robins, United States",1,0,
 "Greenwood Village, CO",1,1,165750
+"Forest, United States",1,0,
+"Hashimoto, Japan",1,0,
+"Sofia, Bulgaria (Remote)",1,0,
+"Scottsdale, RI",1,1,195443
+"Work At Home-Arizona, TX",1,1,195443
+Richardson,1,1,195443
+"Camp Smith, HI",1,1,146950
+"Office, South Africa",1,0,
+"Querétaro, Mexico",1,0,
+"Hartford, CT",1,1,184800
+"New Haven, CT",1,1,184800
+"Beaverton, OR",1,0,
+"Niš, Serbia",1,0,
+"Čačak, Serbia",1,0,
+"Kragujevac, Serbia",1,0,
+Kenya One Africa Place,1,0,
+Mississippi,1,1,195443
+Nebraska,1,1,195443
+North Dakota,1,1,195443
+"Work from hom, NJ",1,1,195443
+"Work from hom, SC",1,1,195443
+South Dakota,1,1,195443
+Vermont,1,1,195443
+Iowa,1,1,195443
+Remote - Argentina,1,1,195443
+Remote - Indonesia,1,1,195443
+Remote - Kansas,1,1,195443
+Remote - Kentucky,1,1,195443
+"Kolkata, India",1,0,
+"Beijing, China (Remote)",1,0,
+Liberty Mutual,1,1,126950
+Remote - Usa Va Springfield,1,1,150000
+"Indianapolis, India",1,0,
+Futuresite-Germany,1,1,159563
+Usa Hi Hickam Afb,1,1,143000
+"Maklár, Hungary",1,0,
+Jacksonville Florida United States,1,1,142300
+Nc-Charlotte Ballantyne,1,1,142300
+Usa Hi Schofield Barracks,1,1,108000
+Usa Co Fort Carson,1,1,108000
+13857 Mclearen Road Vas091,1,1,143853
+"Dubai, Saudi Arabia",1,0,
+"Fort Meade, United States",1,0,
+Remote - Us Wa,1,1,172860
+"Sa111 ~ 1-11 Technology Dr ~ Bldg 111, Australia",1,0,
+"Jacksonville, FL",1,0,
+"Mount Laurel, VA",1,1,121117
+"Boston, Canada",1,1,177500
+Usa Nc Durham,1,1,130000
+Usa Mo Arnold,1,1,90272
+"Work At Home-Arizona, Israel (Remote)",1,1,152955
+"Portage, MI",1,1,136800
+124,1,0,
+Cents,1,1,166055
+22001 Loudoun County Pkwy Vac106,1,1,108000
+"Lancaster, TX",1,0,
+"San Antonio de Belen, Costa Rica",1,0,
+Cottonwood Heights,1,1,269700
+Uk-Cardiff,1,0,
+"Lecce, Italy",1,0,
+New York New York United States,1,1,220900
+"Orlando, United States (Remote)",1,1,170000
+565 Great Northern Way,1,1,135128
+"Greater Seattle Area, CA",1,1,298596
+"Calgary, Alberta, Canada",1,0,
+"Goleta-B, United States",1,0,
+"Annapolis Junction, United States",1,0,
+Customer Proprietary Vac037,1,1,165672
+Usa Va Vienna,1,1,165672
+Usa Ca El Segundo,1,1,125747
+"San Jose, CA (Remote)",1,1,291500
+"Beograd, Serbia",1,0,
+"Pu Dong Xin Qu, China",1,0,
+"Rancho Cordova, CA",1,1,82500
+"Tainan, Taiwan",1,0,
+"West Jordan, UT",1,0,
+"Addison, TX",1,1,242000
 Kentucky,1,1,126950
-"Westford, NC",1,0,
+"Los Angeles, CA (Remote)",1,1,194000
 Tx-Dallas,1,0,
-"Shanghai, China (Remote)",1,0,
 Buc,1,0,
-Remote - Ind,1,0,
-"Burlington, MA",1,1,95400
-"Vancouver, British Columbia, Canada (Remote)",1,0,
+"Windsor, CO",1,0,
+"Lancaster, PA",1,0,
+"Elk Grove Village, IL",1,0,
+"Spartanburg, SC",1,0,
 "Roseville, CA",1,0,
 "All, OH",1,0,
+"Remote - McLean, VA",1,1,211330
+Washington Dc Metro,1,1,211330
+"Irvine, IN",1,1,211330
 "All, PA",1,0,
 "All, NJ",1,0,
 "All, WV",1,0,
 "All, VT",1,0,
 "All, MA",1,0,
 "All, RI",1,0,
+"Irvine, GA",1,1,154700
 "Boulder, OR",1,0,
-"Anaheim, United States",1,0,
-Sf Bay Area,1,1,183885
+"Jaipur, India",1,0,
+"Biñan, Philippines",1,0,
+Seattle Metro,1,1,215450
+Atlanta Metro,1,1,215450
 Taguig Philippines,1,0,
 "Pr110 ~ Rd 110 N Km 28.8 ~ Rd110, United States",1,0,
+Luxembourg,1,0,
 "Durham, Ireland",1,0,
 Limerick,1,0,
-"San Fransisco, CA",1,1,241000
-"Livingston, NJ (Remote)",1,1,212000
 "Vega, TX",1,0,
-"Fab 11, Taiwan",1,0,
 Multi-Client Brazil-Sao Paulo,1,0,
-Va Metro,1,1,190781
-"New York, Israel",1,1,190025
-"Petaling Jaya, Malaysia",1,0,
-"Branchburg, NJ",1,1,147500
-Mississippi,1,1,195443
-Nebraska,1,1,195443
-"Work from hom, NJ",1,1,195443
-"Work from hom, SC",1,1,195443
-South Dakota,1,1,195443
-Vermont,1,1,195443
-Iowa,1,1,195443
-Remote - Kansas,1,1,195443
-Remote - Kentucky,1,1,195443
-"Baton Rouge, LA",1,1,87500
-"Indianapolis, IN",1,1,87500
-"Windsor Locks-B, United States",1,0,
-"Sydney, Singapore",1,1,257230
+Englewood,1,1,136639
+Headquarters- Maryland,1,1,169333
+"Gdansk, Poland",1,0,
 "Morrisville, United States",1,0,
 "Dulles, United States",1,0,
-Remote - Us East Coast,1,1,175000
-Bel Mons,1,1,180000
-Supreme Hq Allied Powers Eu Apc155,1,1,180000
-"Warner Robins, United States",1,0,
-"East Hartford-Etc, United States",1,0,
-"Copenhagen, Denmark",1,0,
+San Jose 5900 Optical Ct,1,1,134700
+"Curitiba, Brazil",1,0,
+UAE,1,1,235000
 100 Mathilda Place,1,1,164500
+"Pr4 ~ Felicia Industrial Park, United States",1,0,
+St B4 ~ Bldg 4,1,0,
+"East Hartford-Rtrc L, United States",1,0,
+50 Moulton St ~ Moulton B2,1,0,
 "Sg318-Cust ~ Tan Son Nhat International Airport ~ Tan Son Nhat Intl, Vietnam",1,0,
-"London, United States",1,0,
-Indonesia,1,0,
+"Bucharest, Romania (Hybrid)",1,0,
 "Lubbock, TX",1,0,
-"Southlake, TX",1,1,147500
-"Kosovo, Finland",1,0,
-"Albania, Greece",1,0,
-Untied States,1,1,115000
-"Office, South Africa",1,0,
-San Francsico,1,0,
-"Office, MA (Remote)",1,1,169333
+"Foster City, CA (Remote)",1,1,295000
+"Fab 11, Taiwan",1,0,
 "East Hartford, CT (Remote)",1,0,
-"Waikato, New Zealand",1,0,
 Dlf Cyber City,1,0,
-"Buenos Aires, Colombia",1,0,
-"Burlington, VA",1,1,186200
-"Remote - McLean, VA",1,1,211330
-Washington Dc Metro,1,1,211330
-"Irvine, IN",1,1,211330
-"Remote - British Columbia, Canada",1,0,
-"San Fernando, CA",1,0,
-Azerbaijan,1,0,
-Turkey,1,0,
+"Reno, NV",1,1,96000
+"Canandaigua, NY",1,1,130000
+"Titusville, NJ",1,1,190750
+National Capital Region,1,0,
 "Freiburg, Germany",1,0,
+Prague Five,1,0,
 "Wuhan, China",1,0,
 "Buckley AFB, CO",1,1,90600
-"Ha Noi, Vietnam",1,0,
-Luxembourg,1,0,
+"New York, Israel",1,1,190025
 "Singapore Boulevard Towers, Singapore",1,0,
-Otto-Ostrowski-Straße 7,1,0,
-San Salvador,1,0,
-Remote - Idaho,1,1,205000
-King Of Prussia,1,1,185000
-"Karachi, Pakistan",1,0,
-"Freeport, FL",1,1,147500
-"Hong Kong Sar, Hong Kong",1,0,
+"Remote - Vancouver, British Columbia, Canada",1,0,
+Remote - US Midwest,1,1,212500
+"West, United States",1,1,140000
 Grand Rapids,1,1,195000
-"Niš, Serbia",1,0,
-"Čačak, Serbia",1,0,
-"Kragujevac, Serbia",1,0,
-"Remote - Livingston, NJ",1,1,203500
 Remote - Evendale,1,1,152500
-San Francisco Surroundings,1,1,187500
-Shanghai Tower A,1,0,
-"Office, United States",1,1,204333
-Z-Test,1,0,
-Templates,1,0,
-Us West Coast,1,1,140000
 "Junortoun, Australia",1,0,
-"Perrysburg, OH",1,0,
-"Graz, Austria",1,0,
-"Wise, VA",1,1,76960
-Remote - Ohio,1,1,170550
-"Montenegro, Greece",1,0,
-"Florianópolis, Brazil",1,0,
+Remote - In The United States,1,0,
+Canada East Coast,1,0,
+Et,1,0,
 "Gettysburg, PA",1,1,139950
-Blr2,1,0,
 Remote - Us Co,1,1,177630
 590 Reston Va,1,1,127250
-Skopje,1,0,
-New York Privy,1,0,
-"Rancho Cordova, CA",1,1,82500
-"Cluj, Romania (Hybrid)",1,0,
-"Hanscom AFB, MA",1,1,156250
-"Llanbedr, United Kingdom",1,0,
-Northern Beltway,1,0,
-Johanna-Dachs-Straße 55,1,0,
-"Owatonna, MN",1,1,103500
-Remote - Us Md,1,1,172860
-"Amsterdam, Germany",1,1,235000
-"London, Poland",1,1,235000
+"Hybrid - Atlanta, GA",1,0,
+Remote - Cet ±4Hrs,1,0,
+"Mercer Island, United States",1,0,
+San Francsico,1,0,
+Z-Test,1,0,
+Templates,1,0,
+"Paris, France (Remote)",1,0,
 "Kraków, Poland (Remote)",1,0,
-"An Khanh Ward, Vietnam",1,0,
-"Cairo, Egypt",1,0,
+"Singapore City, Singapore",1,0,
 "Limerick, Ireland",1,0,
-Western Us,1,1,425000
-Kazakhstan,1,0,
-"Mount Laurel, VA",1,1,121117
-"Chester, VA",1,0,
+"Quebec City, Quebec, Canada",1,0,
+"Wiesbaden, Germany",1,1,227500
+Santa Clara Colocation,1,1,250000
+"Copenhagen, Denmark",1,0,
 "Remote - Toronto Metro, Canada",1,0,
-Location,1,0,
-"Fort Meade, United States",1,0,
-"Seoul, Singapore",1,0,
+"Elk Grove Village, Israel",1,1,160000
 "Raanana, Israel (Remote)",1,0,
-"Rohnert Park, CA",1,1,245000
-Montana,1,1,231100
-"Berlin, Finland",1,0,
-"Nagoya, Japan (Hybrid)",1,0,
-"Osaka, Japan (Hybrid)",1,0,
-"Tokyo, Japan (Hybrid)",1,0,
+Remote - Us East Coast,1,1,175000
 Vietnam.Da Nang,1,0,
-"Drancy, France",1,0,
-"Southwest, United States",1,1,213750
-Cebu City,1,0,
-"Tlajomulco de Zúñiga, Mexico",1,0,
-"Dublin, Switzerland",1,0,
-"Amsterdam, United Kingdom",1,0,
-"Addison, TX",1,1,242000
-"Piscataway, NJ",1,1,76960
-"Metro Manila, Philippines",1,0,
+Remote - Us Cst,1,1,220000
+"Germantown, MD",1,1,136350
+"Reykjanesbaer, Iceland",1,0,
+King Of Prussia,1,1,185000
+"Detroit Area, MI",1,1,140000
 Usa Fl Tampa,1,1,130000
-"New York, United States (Remote)",1,1,251000
-N/A,1,0,
-"Nashville, TN (Remote)",1,1,250000
-"Beograd, Serbia",1,0,
+"Freeport, FL",1,1,147500
+"Remote - Mexico City, Mexico",1,0,
+"San Francisco Surroundings, United Kingdom",1,1,187500
+"Perrysburg, OH",1,0,
+"Louisville, CO",1,1,113700
 Usa Nm Las Cruces,1,1,77189
-"Huila, Colombia",1,0,
 Usa Ga Savannah,1,1,125000
 12 Arthur Street,1,0,
 "Nenagh, Ireland",1,0,
-"East Coast, United States",1,1,192500
-"Mumbai, India (Remote)",1,0,
+"Zagreb, Croatia",1,0,
 Usa Wv Martinsburg,1,1,135000
-Strava London,1,1,240000
-Virginia Region,1,1,175000
+N/A,1,0,
+"Berthoud, CO",1,0,
 Usa Ak Anchorage,1,1,175000
 2711 Technology Dr Mds016,1,1,175000
+Us West Coast,1,1,140000
+"Piscataway, NJ",1,1,76960
 Work At Home-Massachusetts,1,1,195443
-"Scottsdale, RI",1,1,195443
-"Work At Home-Arizona, TX",1,1,195443
-Richardson,1,1,195443
-13857 Mclearen Road Vas091,1,1,143853
-Remote - Usa Md Germantown,1,1,108597
-Usa Nm Los Alamos,1,1,108597
-"Nanjing, China",1,0,
+"Cluj, Romania (Hybrid)",1,0,
+Northern Beltway,1,0,
+"An Khanh Ward, Vietnam",1,0,
+"Des Moines, IA",1,0,
+Location,1,0,
+"Drancy, France",1,0,
+"East Coast, United States",1,1,192500
 "European Union, United Kingdom",1,1,175000
-"Erfurt, Germany",1,0,
-"Letterkenny, Ireland",1,0,
+"Erfurt, Thailand",1,0,
 Usa La Bossier City,1,1,108273
 "All, CO",1,0,
-"BangPa-in, Thailand",1,0,
 "Geel, Belgium",1,0,
+"Miskolc, Hungary",1,0,
 "Edgewood, NY",1,1,120000
 555 Burrard Street,1,0,
-Hybrid - United Kingdom,1,0,
-San Jose 5900 Optical Ct,1,1,134700
 "Remote - County Cork, Ireland",1,0,
-"Siziano, Italy",1,0,
 "Levis, Quebec, Canada",1,0,
 "Denton, TX",1,0,
 "Warren, OH",1,0,
@@ -1517,22 +1476,15 @@ Remote - In The Uk,1,0,
 "Martinsburg, WV",1,1,83038
 Remote - Us Pst,1,1,220000
 "Pleasant Grove, UT",1,0,
-"Osaka, Japan",1,0,
-"Nürnberg, Germany",1,0,
-"Rome, Italy",1,0,
-"Ansbach, Germany",1,0,
+Remote - US East,1,1,220000
+"Burlingame, CA",1,1,205000
 Ho Chi Minh,1,0,
-"Remote - Bengaluru, Poland",1,0,
-"Kurli, India",1,0,
+"Minneapolis, MN",1,0,
+"Suzhou, China",1,0,
 na,1,0,
 "Pleasanton, CA",1,0,
-"District 2, Vietnam",1,0,
-"Lohr am Main, Germany",1,0,
+"Jinan, China",1,0,
 "Cikarang, Indonesia",1,0,
-"Kuala Lumpur, Singapore",1,0,
-"New York, Canada (Remote)",1,1,246250
-"Sunnyvale, Norway",1,1,210000
-"Toronto, Finland",1,1,210000
 Downers Grove,1,1,156250
 "2050 Derry Rd W Mississauga, Canada",1,1,125000
 "Hildesheim, Germany",1,0,
